@@ -1,0 +1,87 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* Nirvana Yoga Saffron Copper & Warm Alabaster Palette */
+  --color-primary: #db5700;
+  --color-primary-dark: #9a3c00;
+  --color-primary-deep: #b84800;
+  --color-primary-hover: #b84800;
+  --color-primary-soft: #fff4ed;
+  --color-accent: #ffffff;
+  --color-accent-hover: #fff4ed;
+
+  /* Typography Colors */
+  --color-heading: #1c1917;
+  --color-text: #44403c;
+  --color-text-muted: #78716c;
+
+  /* Surfaces, Borders & Shadows */
+  --color-bg-main: #ffffff;
+  --color-bg-soft: #faf8f5;
+  --color-card: #ffffff;
+  --color-border: #ede7e0;
+  --color-shadow: rgba(28, 25, 23, 0.08);
+}
+
+.hero-surface {
+  background: linear-gradient(135deg, #1c120c 0%, #3d1c07 60%, #8f3900 100%);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  width: 100%;
+  scroll-behavior: smooth;
+  overflow-x: clip;
+  scroll-padding-top: 96px;
+}
+
+body {
+  width: 100%;
+  min-width: 0;
+  margin: 0;
+  overflow-x: clip;
+  position: relative;
+  color: var(--color-text);
+  background: var(--color-bg-main);
+  font-family: var(--font-site, 'Manrope', system-ui, sans-serif);
+  font-size: 16px;
+  line-height: 1.75;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: var(--font-display-site, 'Jost', system-ui, sans-serif);
+}
+
+@keyframes about-marquee {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-about-marquee {
+  display: flex;
+  width: max-content;
+  animation: about-marquee 32s linear infinite;
+}
+
+.animate-about-marquee:hover {
+  animation-play-state: paused;
+}

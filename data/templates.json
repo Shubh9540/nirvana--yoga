@@ -1,0 +1,2972 @@
+{
+  "common": {
+    "theme": {
+      "fontFamily": "Manrope",
+      "displayFontFamily": "Jost"
+    },
+    "Footer": {
+      "logo": "/main logo/logo1.webp",
+      "logoAlt": "Nirvana Yoga Emblem",
+      "brandName": "",
+      "taglineWhite": "Breathe Deeply.",
+      "taglineAccent": "Move Mindfully.",
+      "quickLinksTitle": "Quick Links",
+      "quickLinks": [
+        {
+          "id": "flink-about",
+          "label": "About Nirvana",
+          "href": "/about"
+        },
+        {
+          "id": "flink-classes",
+          "label": "Yoga & Fitness Classes",
+          "href": "/classes"
+        },
+        {
+          "id": "flink-instructors",
+          "label": "Yoga Masters",
+          "href": "/instructors"
+        },
+        {
+          "id": "flink-membership",
+          "label": "Membership Plans",
+          "href": "/membership"
+        },
+        {
+          "id": "flink-schedule",
+          "label": "Class Schedule",
+          "href": "/schedule"
+        },
+        {
+          "id": "flink-workshops",
+          "label": "Workshops & Retreats",
+          "href": "/workshops"
+        },
+        {
+          "id": "flink-blog",
+          "label": "Our Blog",
+          "href": "/blog"
+        },
+        {
+          "id": "flink-faq",
+          "label": "Practice FAQs",
+          "href": "/faq"
+        },
+        {
+          "id": "flink-privacy",
+          "label": "Privacy Policy",
+          "href": "/privacy-policy"
+        },
+        {
+          "id": "flink-terms",
+          "label": "Terms & Conditions",
+          "href": "/terms"
+        },
+        {
+          "id": "flink-sitemap",
+          "label": "Sitemap",
+          "href": "/sitemap"
+        },
+        {
+          "id": "flink-contact",
+          "label": "Contact Studio",
+          "href": "/contact"
+        }
+      ],
+      "addressTitle": "Studio Address",
+      "address": "123 Main St, New York, NY, USA",
+      "emailTitle": "Email Us",
+      "email": "info@xyz.com",
+      "emailHref": "mailto:info@xyz.com",
+      "phoneTitle": "Call Us",
+      "phone": "+1 00000 00000",
+      "phoneHref": "tel:+10000000000",
+      "socialLinks": [
+        {
+          "id": "soc-fb",
+          "platform": "facebook",
+          "label": "Facebook",
+          "href": "https://facebook.com"
+        },
+        {
+          "id": "soc-ig",
+          "platform": "instagram",
+          "label": "Instagram",
+          "href": "https://instagram.com"
+        },
+        {
+          "id": "soc-yt",
+          "platform": "youtube",
+          "label": "YouTube",
+          "href": "https://youtube.com"
+        },
+        {
+          "id": "soc-li",
+          "platform": "linkedin",
+          "label": "LinkedIn",
+          "href": "https://linkedin.com"
+        }
+      ],
+      "copyrightPrefix": "© 2026 ",
+      "copyrightBrand": "Nirvana Yoga",
+      "copyrightSuffix": ". All Rights Reserved.",
+      "poweredByPrefix": "| Powered By ",
+      "poweredByLabel": "Lestow",
+      "poweredByUrl": "https://lestow.com/"
+    }
+  },
+  "categories": {
+    "FitnessYoga": {
+      "sections": {
+        "Header": {
+          "variants": {
+            "FitnessYogaHeader": {
+              "logo": "/main logo/logo1.webp",
+              "logoAlt": "Nirvana Yoga",
+              "brandName": "Nirvana Yoga",
+              "navLinks": [
+                {
+                  "id": "nav-home",
+                  "label": "Home",
+                  "href": "/"
+                },
+                {
+                  "id": "nav-about",
+                  "label": "About",
+                  "href": "/about",
+                  "children": [
+                    {
+                      "id": "sub-about",
+                      "label": "About Us",
+                      "href": "/about"
+                    },
+                    {
+                      "id": "sub-certifications",
+                      "label": "Certifications",
+                      "href": "/certifications"
+                    },
+                    {
+                      "id": "sub-instructors",
+                      "label": "Instructors",
+                      "href": "/instructors"
+                    },
+                    {
+                      "id": "sub-gallery",
+                      "label": "Gallery",
+                      "href": "/gallery"
+                    },
+                    {
+                      "id": "sub-retreats",
+                      "label": "Retreats",
+                      "href": "/retreats"
+                    }
+                  ]
+                },
+                {
+                  "id": "nav-classes",
+                  "label": "Classes",
+                  "href": "/classes",
+                  "children": [
+                    {
+                      "id": "sub-classes",
+                      "label": "All Classes",
+                      "href": "/classes"
+                    },
+                    {
+                      "id": "sub-schedule",
+                      "label": "Schedule",
+                      "href": "/schedule"
+                    },
+                    {
+                      "id": "sub-workshops",
+                      "label": "Workshops",
+                      "href": "/workshops"
+                    },
+                    {
+                      "id": "sub-events",
+                      "label": "Events",
+                      "href": "/events"
+                    },
+                    {
+                      "id": "sub-assessments",
+                      "label": "Assessments",
+                      "href": "/assessments"
+                    },
+                    {
+                      "id": "sub-resources",
+                      "label": "Resources",
+                      "href": "/resources"
+                    },
+                    {
+                      "id": "sub-downloads",
+                      "label": "Downloads",
+                      "href": "/downloads"
+                    }
+                  ]
+                },
+                {
+                  "id": "nav-membership",
+                  "label": "Membership",
+                  "href": "/membership",
+                  "children": [
+                    {
+                      "id": "sub-join",
+                      "label": "Membership Plans",
+                      "href": "/membership"
+                    },
+                    {
+                      "id": "sub-transformations",
+                      "label": "Transformations",
+                      "href": "/transformations"
+                    },
+                    {
+                      "id": "sub-community",
+                      "label": "Community",
+                      "href": "/community"
+                    },
+                    {
+                      "id": "sub-faq",
+                      "label": "FAQ",
+                      "href": "/faq"
+                    }
+                  ]
+                },
+                {
+                  "id": "nav-blog",
+                  "label": "Blog",
+                  "href": "/blog"
+                },
+                {
+                  "id": "nav-contact",
+                  "label": "Contact",
+                  "href": "/contact"
+                }
+              ],
+              "ctaLabel": "Book Trial Class",
+              "ctaHref": "/membership"
+            }
+          }
+        },
+        "Hero": {
+          "variants": {
+            "FitnessYogaHero": {
+              "eyebrow": "Holistic Fitness & Mindful Movement",
+              "headlineWhite": "Awaken Strength,",
+              "headlineAccent": "Find Inner Stillness",
+              "subtitle": "Step into Nirvana Yoga — a sunlit studio blending traditional Hatha, dynamic Vinyasa, athletic Power Sculpt, and restorative breathwork for every body.",
+              "primaryCtaLabel": "Explore Classes",
+              "primaryCtaHref": "/classes",
+              "secondaryCtaLabel": "Start Free Trial",
+              "secondaryCtaHref": "/membership",
+              "quickLinkLabel": "View Today's Schedule",
+              "quickLinkHref": "/schedule",
+              "image": "/images/yoga/hero1.webp",
+              "imageAlt": "Practitioners flowing through Vinyasa Warrior II poses in sunlit Nirvana Yoga studio",
+              "slides": [
+                {
+                  "id": "hero-slide-1",
+                  "eyebrow": "ONLINE & STUDIO YOGA FOR MIND & BODY",
+                  "headlineLine1": "Mindful Yoga &",
+                  "headlineLine2": "Fitness Sessions",
+                  "primaryCtaLabel": "Discover Now",
+                  "primaryCtaHref": "/classes",
+                  "secondaryCtaLabel": "How It Works",
+                  "secondaryCtaHref": "/about",
+                  "image": "/images/yoga/hero1.webp",
+                  "imageAlt": "Practitioners flowing through Vinyasa yoga in sunlit Nirvana Yoga studio"
+                },
+                {
+                  "id": "hero-slide-2",
+                  "eyebrow": "BREATH-LED STRENGTH & FLEXIBILITY",
+                  "headlineLine1": "Dynamic Vinyasa",
+                  "headlineLine2": "& Core Alignment",
+                  "primaryCtaLabel": "Explore Classes",
+                  "primaryCtaHref": "/classes",
+                  "secondaryCtaLabel": "View Schedule",
+                  "secondaryCtaHref": "/schedule",
+                  "image": "/images/yoga/hero2.jpg",
+                  "imageAlt": "Vinyasa Warrior II alignment in warm wooden yoga studio"
+                },
+                {
+                  "id": "hero-slide-3",
+                  "eyebrow": "YOGA STUDIO & RECOVERY CARE",
+                  "headlineLine1": "Find Stillness",
+                  "headlineLine2": "Within Every Breath",
+                  "primaryCtaLabel": "Start Free Trial",
+                  "primaryCtaHref": "/membership",
+                  "secondaryCtaLabel": "Tour Studio",
+                  "secondaryCtaHref": "/about",
+                  "image": "/images/yoga/hero3.jpg",
+                  "imageAlt": "Spacious bamboo and oak studio at Nirvana Yoga"
+                }
+              ]
+            }
+          }
+        },
+        "Certifications": {
+          "variants": {
+            "FitnessYogaCertifications": {
+              "eyebrow": "Certifications",
+              "titleWhite": "Certified",
+              "titleAccent": "Accreditations",
+              "subtitle": "Every class, coach, and 200-hour teacher training curriculum at Nirvana Yoga is backed by premier international yoga and fitness bodies.",
+              "ctaLabel": "All Certifications",
+              "ctaHref": "/certifications",
+              "detailCtaLabel": "View Credential",
+              "image": "/images/yoga/certificate.webp",
+              "imageAlt": "Nirvana Yoga Accredited Training Certificates",
+              "partners": [
+                {
+                  "id": "yoga-alliance-rys",
+                  "name": "Yoga Alliance RYS 200 & 500",
+                  "shortCode": "YA-RYS",
+                  "category": "International Yoga Registry",
+                  "recognition": "Registered Yoga School",
+                  "description": "Internationally recognized 200-hour and 500-hour teacher training standards ensuring authentic anatomy, philosophy, and safe sequencing.",
+                  "websiteLabel": "Global Yoga Registry",
+                  "overview": "Our Registered Yoga School designation certifies that all Nirvana Yoga foundational and advanced teacher trainings meet strict international benchmarks for alignment, pranayama, and ethics.",
+                  "approvedStreams": [
+                    "200-Hour Vinyasa & Hatha Foundation",
+                    "300-Hour Advanced Therapeutic Sequencing",
+                    "50-Hour Yin & Restorative Certification"
+                  ],
+                  "verificationSteps": [
+                    "Verify our RYS directory listing via Yoga Alliance",
+                    "Review lead trainer E-RYT 500 credentials",
+                    "Receive internationally portable teaching certificate"
+                  ],
+                  "logo": "/images/yoga/cert-1.png"
+                },
+                {
+                  "id": "iayt-therapy",
+                  "name": "International Association of Yoga Therapists",
+                  "shortCode": "IAYT",
+                  "category": "Therapeutic Wellness",
+                  "recognition": "Accredited Practice Partner",
+                  "description": "Evidence-informed therapeutic yoga protocols supporting spine health, joint mobility, and stress resilience.",
+                  "websiteLabel": "Therapeutic Standard",
+                  "overview": "Through IAYT-aligned methodology, our restorative and mobility specialists tailor sessions for posture correction, injury recovery, and nervous system balance.",
+                  "approvedStreams": [
+                    "Spine & Posture Alignment Therapy",
+                    "Stress & Breathwork Rehabilitation",
+                    "Senior & Gentle Mobility Care"
+                  ],
+                  "verificationSteps": [
+                    "Book a 1-on-1 posture intake assessment",
+                    "Receive a personalized movement blueprint",
+                    "Track monthly mobility milestones"
+                  ],
+                  "logo": "/images/yoga/cert-2.png"
+                },
+                {
+                  "id": "ace-fitness",
+                  "name": "ACE Integrated Fitness Council",
+                  "shortCode": "ACE",
+                  "category": "Functional Strength & Conditioning",
+                  "recognition": "Certified Conditioning Hub",
+                  "description": "Science-backed biomechanics and core conditioning integrated seamlessly into our Power Sculpt and Athletic Flow classes.",
+                  "websiteLabel": "Fitness Council",
+                  "overview": "Our athletic yoga and core sculpt classes pair traditional breath-led movement with ACE-certified functional strength principles for sustainable stamina.",
+                  "approvedStreams": [
+                    "Core & Functional Mobility Conditioning",
+                    "Athletic Flexibility & Balance Training",
+                    "Metabolic Breath & Recovery Protocols"
+                  ],
+                  "verificationSteps": [
+                    "Complete baseline strength & flexibility check",
+                    "Select progressive conditioning tracks",
+                    "Monitor heart-rate & recovery improvements"
+                  ],
+                  "logo": "/images/yoga/cert-3.png"
+                },
+                {
+                  "id": "mindful-guild",
+                  "name": "Mindful Breath & Meditation Guild",
+                  "shortCode": "MBMG",
+                  "category": "Pranayama & Sound Healing",
+                  "recognition": "Certified Studio",
+                  "description": "Dedicated standards for guided pranayama, yoga nidra, and acoustic sound bath sessions in serene environments.",
+                  "websiteLabel": "Mindfulness Guild",
+                  "overview": "From morning pranayama circles to candlelit sound baths, our mindfulness faculty upholds trauma-informed, deeply restorative meditation practices.",
+                  "approvedStreams": [
+                    "Pranayama & Breath Regulation",
+                    "Yoga Nidra Deep Rest",
+                    "Crystal Bowl Sound Immersion"
+                  ],
+                  "verificationSteps": [
+                    "Join an introductory breathwork orientation",
+                    "Choose morning or evening stillness sessions",
+                    "Access guided audio practices in our library"
+                  ],
+                  "logo": "/images/yoga/cert-4.png"
+                },
+                {
+                  "id": "nasm-corrective",
+                  "name": "NASM Corrective Exercise",
+                  "shortCode": "NASM-CES",
+                  "logo": "/images/yoga/cert-5.png",
+                  "category": "Biomechanics & Recovery",
+                  "recognition": "Certified Movement Specialist",
+                  "description": "Corrective exercise and joint stabilization standards integrated into our mobility and posture programs.",
+                  "websiteLabel": "Corrective Standard",
+                  "overview": "Our NASM-certified specialists assess muscular imbalances and integrate safe corrective progressions into every class.",
+                  "approvedStreams": [
+                    "Postural Alignment & Stability",
+                    "Shoulder & Hip Mobility Prep",
+                    "Injury Prevention Conditioning"
+                  ],
+                  "verificationSteps": [
+                    "Complete initial movement screen",
+                    "Follow personalized mobility cues",
+                    "Re-assess joint range every 8 weeks"
+                  ]
+                },
+                {
+                  "id": "rpyt-prenatal",
+                  "name": "Registered Prenatal Yoga (RPYT)",
+                  "shortCode": "RPYT",
+                  "logo": "/images/yoga/cert-6.png",
+                  "category": "Holistic Prenatal & Postnatal",
+                  "recognition": "Registered Prenatal School",
+                  "description": "Dedicated prenatal and postnatal breathwork, pelvic floor care, and gentle restorative movement.",
+                  "websiteLabel": "Prenatal Registry",
+                  "overview": "Led by RPYT-certified teachers, our prenatal and postnatal sessions nurture strength, calm breath, and safe recovery.",
+                  "approvedStreams": [
+                    "Trimester-Adapted Gentle Flow",
+                    "Pelvic Floor & Core Restoration",
+                    "Breathwork for Calm & Sleep"
+                  ],
+                  "verificationSteps": [
+                    "Consult with our RPYT lead instructor",
+                    "Join small-group supportive sessions",
+                    "Transition smoothly to postnatal care"
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        "AboutUs": {
+          "variants": {
+            "FitnessYogaAboutUs": {
+              "eyebrow": "About Us",
+              "titleWhite": "Build Strength &",
+              "titleAccent": "Find Balance",
+              "highlightBrand": "Nirvana Yoga",
+              "paragraph1": "Founded as a calm refuge from the rush of city life, Nirvana Yoga brings together authentic yogic lineage and modern functional fitness under one sunlit roof.",
+              "paragraph2": "Whether you step onto the mat to build lean core strength, deepen flexibility, or quiet a busy mind, our certified masters guide every breath with warmth and precision.",
+              "ctaLabel": "Discover Our Philosophy",
+              "ctaHref": "/about",
+              "showcaseImages": [
+                {
+                  "id": "about-vinyasa",
+                  "image": "/images/yoga/yoga-vinyasa.jpg",
+                  "alt": "Vinyasa Warrior II flow in warm sunlit studio",
+                  "styleLabel": "Vinyasa Flow"
+                },
+                {
+                  "id": "about-power",
+                  "image": "/images/yoga/yoga-power.jpg",
+                  "alt": "Core strength and power yoga conditioning class",
+                  "styleLabel": "Power & Core Sculpt"
+                },
+                {
+                  "id": "about-yin",
+                  "image": "/images/yoga/yoga-yin.jpg",
+                  "alt": "Restorative Yin yoga with soft linen bolsters",
+                  "styleLabel": "Yin & Restorative"
+                },
+                {
+                  "id": "about-retreat",
+                  "image": "/images/yoga/yoga-retreat.jpg",
+                  "alt": "Outdoor cedar yoga retreat deck surrounded by forest",
+                  "styleLabel": "Nature Retreats"
+                }
+              ],
+              "extraParagraph": "With small-batch classes, natural cork mats, and personalized posture guidance, every visit helps you move better, breathe deeper, and feel energized throughout your week."
+            }
+          }
+        },
+        "Classes": {
+          "variants": {
+            "FitnessYogaClasses": {
+              "eyebrow": "Our Classes",
+              "titleWhite": "Our Yoga &",
+              "titleAccent": "Fitness Classes",
+              "subtitle": "From energizing morning flows to deeply restorative evening stillness, explore programs crafted for beginners, athletes, and aspiring teachers.",
+              "viewAllLabel": "View All Programs",
+              "viewAllHref": "/classes",
+              "detailCtaLabel": "Explore Class",
+              "items": [
+                {
+                  "id": "vinyasa-flow",
+                  "title": "Dynamic Vinyasa Flow",
+                  "level": "All Levels • Energizing",
+                  "duration": "60 Mins • Daily",
+                  "affiliation": "Yoga Alliance RYS",
+                  "eligibility": "Open to beginners & regular practitioners",
+                  "description": "Breath-synchronized movement linking strength, fluidity, and balance into a moving meditation.",
+                  "overview": "Dynamic Vinyasa Flow builds heat from within through intelligent sun salutations, standing sequences, and mindful transitions designed to elevate stamina and joint mobility.",
+                  "highlights": [
+                    "Seamless breath-to-movement sequencing",
+                    "Hands-on alignment cues & prop variations",
+                    "Boosts cardiovascular endurance and flexibility"
+                  ],
+                  "careers": [
+                    "Improved Posture & Spine Health",
+                    "Lean Full-Body Strength",
+                    "Mental Clarity & Stress Relief"
+                  ],
+                  "image": "/images/yoga/yoga-vinyasa.jpg",
+                  "alt": "Practitioner in Warrior II pose during Vinyasa Flow"
+                },
+                {
+                  "id": "hatha-alignment",
+                  "title": "Classic Hatha & Alignment",
+                  "level": "Beginner Friendly",
+                  "duration": "60 Mins • Morning & Evening",
+                  "affiliation": "Yoga Alliance RYS",
+                  "eligibility": "Ideal for newcomers & posture focus",
+                  "description": "Foundational postures held with mindful awareness, breath control, and structural precision.",
+                  "overview": "Rooted in classical yoga, our Hatha & Alignment program slows down the pace so you can master foundational asanas, unlock tight hips and shoulders, and build lasting stability.",
+                  "highlights": [
+                    "Detailed breakdown of foundational poses",
+                    "Guided Pranayama breathwork included",
+                    "Safe, supportive pace for every age"
+                  ],
+                  "careers": [
+                    "Joint Stability & Balance",
+                    "Deep Breath Capacity",
+                    "Pain-Free Daily Movement"
+                  ],
+                  "image": "/images/yoga/yoga-hatha.jpg",
+                  "alt": "Classic Hatha yoga Tree Pose alignment in sunlit studio"
+                },
+                {
+                  "id": "power-core-sculpt",
+                  "title": "Power Yoga & Core Sculpt",
+                  "level": "Intermediate • High Energy",
+                  "duration": "55 Mins • Daily",
+                  "affiliation": "ACE Fitness Council",
+                  "eligibility": "Basic movement readiness recommended",
+                  "description": "Athletic yoga fused with functional core conditioning for total-body tone and endurance.",
+                  "overview": "Power Yoga & Core Sculpt blends strong isometric holds, plank progressions, and dynamic flows to fire up deep stabilizing muscles while preserving mindful breath.",
+                  "highlights": [
+                    "Targeted core, glute & upper-body activation",
+                    "Athletic pacing with energizing playlists",
+                    "Functional strength without heavy joint impact"
+                  ],
+                  "careers": [
+                    "Core Power & Athletic Tone",
+                    "Metabolic Endurance",
+                    "Injury-Resilient Mobility"
+                  ],
+                  "image": "/images/yoga/yoga-power.jpg",
+                  "alt": "Athletic core conditioning and power yoga class"
+                },
+                {
+                  "id": "yin-restorative",
+                  "title": "Yin & Restorative Yoga",
+                  "level": "All Levels • Deep Recovery",
+                  "duration": "75 Mins • Evening",
+                  "affiliation": "IAYT Therapeutic",
+                  "eligibility": "Perfect for recovery, stress & sleep",
+                  "description": "Floor-based passive stretches supported by bolsters to release deep fascia and calm the nervous system.",
+                  "overview": "Unwind in warm ambient light with long-held passive postures supported by organic linen bolsters and blocks, melting away muscular tension and mental fatigue.",
+                  "highlights": [
+                    "3–5 minute supported myofascial release",
+                    "Nervous system down-regulation & Yoga Nidra",
+                    "Ideal complement to high-intensity training"
+                  ],
+                  "careers": [
+                    "Deep Sleep & Cortisol Balance",
+                    "Hip & Lower Back Release",
+                    "Emotional Calm & Renewal"
+                  ],
+                  "image": "/images/yoga/yoga-yin.jpg",
+                  "alt": "Restorative Yin yoga supported by linen bolsters"
+                },
+                {
+                  "id": "mindful-meditation",
+                  "title": "Pranayama & Meditation",
+                  "level": "All Levels • Stillness",
+                  "duration": "45 Mins • Sunrise & Dusk",
+                  "affiliation": "Mindfulness Guild",
+                  "eligibility": "No prior meditation experience needed",
+                  "description": "Guided breath regulation, seated stillness, and sound resonance to cultivate unshakable focus.",
+                  "overview": "Learn timeless pranayama techniques including Nadi Shodhana, Box Breathing, and guided mindfulness to sharpen focus, lower blood pressure, and restore inner peace.",
+                  "highlights": [
+                    "Practical daily breathwork tools",
+                    "Posture-supported seated cushions",
+                    "Weekly crystal bowl sound bath integration"
+                  ],
+                  "careers": [
+                    "Sharper Focus & Productivity",
+                    "Anxiety & Stress Reduction",
+                    "Heart-Rate Variability Gains"
+                  ],
+                  "image": "/images/yoga/yoga-meditation.jpg",
+                  "alt": "Seated lotus meditation in tranquil wooden studio"
+                },
+                {
+                  "id": "nature-retreat-flow",
+                  "title": "Outdoor Terrace & Mobility",
+                  "level": "All Levels • Holistic",
+                  "duration": "60 Mins • Weekends",
+                  "affiliation": "Nirvana Yoga",
+                  "eligibility": "Open to all members & guests",
+                  "description": "Fresh-air mobility flows and gentle spinal decompression set on our lush garden deck.",
+                  "overview": "Reconnect with nature through fluid morning salutations, shoulder and hip mobility drills, and refreshing herbal tea fellowship after practice.",
+                  "highlights": [
+                    "Open-air cedar deck surrounded by greenery",
+                    "Full-body joint lubrication & mobility",
+                    "Complimentary post-class herbal tea"
+                  ],
+                  "careers": [
+                    "Natural Vitamin D & Fresh Air",
+                    "Fluid Joint Range of Motion",
+                    "Community Connection"
+                  ],
+                  "image": "/images/yoga/yoga-retreat.jpg",
+                  "alt": "Outdoor cedar yoga deck surrounded by lush forest"
+                }
+              ]
+            }
+          }
+        },
+        "WhyChooseUs": {
+          "variants": {
+            "FitnessYogaWhyChooseUs": {
+              "eyebrow": "Why Choose Us",
+              "titleWhite": "Why Practice at",
+              "titleAccent": "Nirvana Yoga",
+              "tagline": "MINDFUL ALIGNMENT • NATURAL MATERIALS • PERSONALIZED CARE",
+              "bullets": [
+                "Small-batch classes capped for attentive, hands-on alignment",
+                "Eco-friendly cork mats, organic linen bolsters & sunlit oak floors",
+                "Integrated wellness tracking from posture check to peak vitality"
+              ],
+              "centerImage": "/images/yoga/yoga-meditation.jpg",
+              "centerImageAlt": "Calm practitioner in seated meditation pose at Nirvana Yoga",
+              "features": [
+                {
+                  "id": "pillar-masters",
+                  "icon": "instructors",
+                  "title": "E-RYT 500 Masters",
+                  "description": "Learn directly from veteran yogis and certified functional fitness coaches dedicated to safe progression."
+                },
+                {
+                  "id": "pillar-styles",
+                  "icon": "styles",
+                  "title": "6 Holistic Disciplines",
+                  "description": "Seamlessly balance high-energy Power Sculpt days with deeply restorative Yin and Breathwork."
+                },
+                {
+                  "id": "pillar-batches",
+                  "icon": "batches",
+                  "title": "Intimate Class Sizes",
+                  "description": "Every mat space is thoughtfully spaced so instructors can offer personalized modifications."
+                },
+                {
+                  "id": "pillar-studio",
+                  "icon": "supportive",
+                  "title": "Clean & Peaceful Studio",
+                  "description": "HEPA-filtered fresh air, abundant indoor greenery, and a complimentary organic herbal tea lounge."
+                }
+              ]
+            }
+          }
+        },
+        "Instructors": {
+          "variants": {
+            "FitnessYogaInstructors": {
+              "eyebrow": "Meet Your Trainers",
+              "titleWhite": "Our Yoga",
+              "titleAccent": "Instructors",
+              "subtitle": "Compassionate teachers blending classical yogic wisdom with modern anatomy and athletic conditioning.",
+              "ctaLabel": "Meet All Instructors",
+              "ctaHref": "/instructors",
+              "profileCtaLabel": "View Profile",
+              "members": [
+                {
+                  "id": "ananya-sharma",
+                  "name": "Ananya Sharma",
+                  "role": "Founder & Lead Vinyasa Master",
+                  "qualification": "E-RYT 500 • YACEP",
+                  "department": "Vinyasa & Teacher Training",
+                  "experience": "14 Years Teaching",
+                  "bio": "Trained in Rishikesh and New York, Ananya weaves rhythmic breathwork with creative, joint-safe Vinyasa sequences that empower students at every stage.",
+                  "officeHours": "Mon – Fri • 8:00 AM – 12:00 PM",
+                  "subjects": [
+                    "Dynamic Vinyasa",
+                    "Pranayama",
+                    "200-Hr Teacher Training"
+                  ],
+                  "image": "/images/yoga/yoga-instructor-3.jpg",
+                  "alt": "Ananya Sharma Lead Yoga Master at Nirvana Yoga"
+                },
+                {
+                  "id": "marcus-vance",
+                  "name": "Marcus Vance",
+                  "role": "Power Sculpt & Mobility Director",
+                  "qualification": "ACE-CPT • RYT 300",
+                  "department": "Athletic Conditioning",
+                  "experience": "10 Years Coaching",
+                  "bio": "Marcus bridges functional strength training and Ashtanga discipline, helping athletes and busy professionals build resilient cores and pain-free mobility.",
+                  "officeHours": "Tue – Sat • 7:00 AM – 11:30 AM",
+                  "subjects": [
+                    "Power Core Sculpt",
+                    "Athletic Mobility",
+                    "Handstand Mechanics"
+                  ],
+                  "image": "/images/yoga/yoga-power.jpg",
+                  "alt": "Marcus Vance Power Sculpt and Mobility Coach"
+                },
+                {
+                  "id": "elena-rostova",
+                  "name": "Elena Rostova",
+                  "role": "Yin & Therapeutic Yoga Specialist",
+                  "qualification": "C-IAYT • E-RYT 500",
+                  "department": "Restorative & Therapy",
+                  "experience": "11 Years Clinical Yoga",
+                  "bio": "Specializing in nervous system recovery and myofascial release, Elena creates deeply nurturing Yin and Yoga Nidra experiences.",
+                  "officeHours": "Mon – Thu • 4:00 PM – 7:30 PM",
+                  "subjects": [
+                    "Yin & Fascia Release",
+                    "Yoga Nidra",
+                    "Spine Care Therapy"
+                  ],
+                  "image": "/images/yoga/yoga-yin.jpg",
+                  "alt": "Elena Rostova Yin and Restorative Specialist"
+                },
+                {
+                  "id": "dev-patel",
+                  "name": "Dev Patel",
+                  "role": "Classical Hatha & Meditation Guide",
+                  "qualification": "E-RYT 500 • Breathwork Coach",
+                  "department": "Hatha & Mindfulness",
+                  "experience": "13 Years Practice",
+                  "bio": "Dev brings clarity and warmth to traditional Hatha alignment, guiding practitioners toward steady posture, deep breath, and lasting mental calm.",
+                  "officeHours": "Wed – Sun • 9:00 AM – 1:00 PM",
+                  "subjects": [
+                    "Classical Hatha",
+                    "Guided Meditation",
+                    "Sound Bath Healing"
+                  ],
+                  "image": "/images/yoga/yoga-hatha.jpg",
+                  "alt": "Dev Patel Classical Hatha and Meditation Guide"
+                },
+                {
+                  "id": "meera-kapoor",
+                  "name": "Meera Kapoor",
+                  "role": "Ashtanga & Sound Healing Guide",
+                  "qualification": "RYT 500 • Sound Therapist",
+                  "department": "Ashtanga & Sound Bath",
+                  "experience": "9 Years Teaching",
+                  "bio": "Meera pairs traditional Ashtanga primary series discipline with calming crystal bowl sound healing to balance strength and deep rest.",
+                  "officeHours": "Thu – Sun • 10:00 AM – 2:00 PM",
+                  "subjects": [
+                    "Ashtanga Primary",
+                    "Sound Bath Healing",
+                    "Breath Awareness"
+                  ],
+                  "image": "/images/yoga/yoga-vinyasa.jpg",
+                  "alt": "Meera Kapoor Ashtanga and Sound Healing Guide"
+                }
+              ]
+            }
+          }
+        },
+        "Gallery": {
+          "variants": {
+            "FitnessYogaGallery": {
+              "eyebrow": "Gallery",
+              "titleWhite": "Our Studio",
+              "titleAccent": "Gallery",
+              "subtitle": "Glimpses of morning sun salutations, forest retreat decks, and our organic herbal tea lounge.",
+              "items": [
+                {
+                  "id": "gal-1",
+                  "image": "/images/yoga/hero1.webp",
+                  "alt": "Morning Vinyasa group flow in sunlit studio",
+                  "caption": "Morning Sun Salutation Flow",
+                  "category": "Daily Practice"
+                },
+                {
+                  "id": "gal-2",
+                  "image": "/images/yoga/yoga-sanctuary.jpg",
+                  "alt": "Spacious bamboo yoga studio interior",
+                  "caption": "Main Yoga Studio Hall",
+                  "category": "Studio Space"
+                },
+                {
+                  "id": "gal-3",
+                  "image": "/images/yoga/yoga-retreat.jpg",
+                  "alt": "Outdoor cedar yoga retreat deck in forest",
+                  "caption": "Weekend Forest Retreat Deck",
+                  "category": "Retreats"
+                },
+                {
+                  "id": "gal-4",
+                  "image": "/images/yoga/yoga-lounge.jpg",
+                  "alt": "Organic herbal tea bar and wellness lounge",
+                  "caption": "Organic Herbal Tea Lounge",
+                  "category": "Community"
+                },
+                {
+                  "id": "gal-5",
+                  "image": "/images/yoga/yoga-vinyasa.jpg",
+                  "alt": "Focused Warrior II alignment practice",
+                  "caption": "Alignment & Strength Precision",
+                  "category": "Vinyasa"
+                },
+                {
+                  "id": "gal-6",
+                  "image": "/images/yoga/yoga-yin.jpg",
+                  "alt": "Evening Yin yoga with linen bolsters",
+                  "caption": "Evening Restorative Stillness",
+                  "category": "Recovery"
+                },
+                {
+                  "id": "gal-7",
+                  "image": "/images/yoga/yoga-hatha.jpg",
+                  "alt": "Classic Hatha Tree Pose alignment session",
+                  "caption": "Hatha Balance & Alignment",
+                  "category": "Hatha Yoga"
+                },
+                {
+                  "id": "gal-8",
+                  "image": "/images/yoga/yoga-power.jpg",
+                  "alt": "Core strength and power yoga conditioning",
+                  "caption": "Power Yoga & Core Sculpt",
+                  "category": "Strength"
+                },
+                {
+                  "id": "gal-9",
+                  "image": "/images/yoga/yoga-meditation.jpg",
+                  "alt": "Calm seated lotus meditation session",
+                  "caption": "Morning Breathwork & Stillness",
+                  "category": "Meditation"
+                }
+              ],
+              "ctaLabel": "View Full Gallery",
+              "ctaHref": "/gallery",
+              "loadMoreLabel": "Load More",
+              "noMoreLabel": "No more images added"
+            }
+          }
+        },
+        "Faq": {
+          "variants": {
+            "FitnessYogaFaq": {
+              "eyebrow": "FAQ",
+              "titleWhite": "Frequently Asked",
+              "titleAccent": "Questions",
+              "subtitle": "Everything you need to know before unrolling your mat for the first time at Nirvana Yoga.",
+              "image": "/images/yoga/yoga-faq.jpg",
+              "imageAlt": "Yoga instructor welcoming a new member in the Nirvana Yoga lounge",
+              "items": [
+                {
+                  "id": "faq-1",
+                  "question": "Do I need to be flexible before joining Nirvana Yoga?",
+                  "answer": "Not at all! Flexibility is a result of consistent practice, never a prerequisite. Our Classical Hatha and All-Levels Vinyasa classes include cork blocks, straps, and bolsters so every body moves safely."
+                },
+                {
+                  "id": "faq-2",
+                  "question": "Are yoga mats and props provided at the studio?",
+                  "answer": "Yes. We provide complimentary antimicrobial cork mats, organic cotton bolsters, blocks, and filtered hydration stations, plus fresh herbal tea in our lounge."
+                },
+                {
+                  "id": "faq-3",
+                  "question": "Which class should I start with as a complete beginner?",
+                  "answer": "We recommend starting with Classic Hatha & Alignment or our Restorative Yin sessions. You can also book a complimentary 15-minute posture orientation with our instructors."
+                },
+                {
+                  "id": "faq-4",
+                  "question": "Can I pause or switch my membership plan anytime?",
+                  "answer": "Yes, all monthly unlimited memberships include flexible pause options for travel and seamless upgrades if you decide to add workshops or 1-on-1 coaching."
+                },
+                {
+                  "id": "faq-5",
+                  "question": "Do you offer Yoga Alliance certified Teacher Training?",
+                  "answer": "Yes! Nirvana Yoga hosts spring and autumn 200-Hour RYS Teacher Training cohorts as well as 50-Hour Yin & Breathwork intensives."
+                }
+              ]
+            }
+          }
+        },
+        "Contact": {
+          "variants": {
+            "FitnessYogaContact": {
+              "eyebrow": "Contact Us",
+              "titleWhite": "Send us",
+              "titleAccent": "an inquiry",
+              "titleEnd": "",
+              "subtitle": "Interested in joining our classes or booking a trial session? Send us a note!",
+              "image": "/images/yoga/yoga-contact.jpg",
+              "imageAlt": "Serene Nirvana Yoga studio reception desk and sunlit lounge",
+              "namePlaceholder": "Your name:",
+              "phonePlaceholder": "Your phone:",
+              "emailPlaceholder": "Your email:",
+              "subjectPlaceholder": "Your message:",
+              "messagePlaceholder": "Send us a note...",
+              "submitLabel": "Send",
+              "successMessage": "Namaste! Your trial request has been received.",
+              "errorMessage": "Please enter your name, email, and message to continue."
+            }
+          }
+        },
+        "AboutPage": {
+          "variants": {
+            "FitnessYogaAboutPage": {
+              "banner": {
+                "eyebrow": "About Nirvana Yoga",
+                "title": "About",
+                "titleAccent": "Nirvana Yoga",
+                "subtitle": "Discover our roots, our eco-conscious studio philosophy, and the community that makes every breath meaningful.",
+                "paths": [
+                  {
+                    "id": "p-home",
+                    "label": "Home",
+                    "href": "/"
+                  },
+                  {
+                    "id": "p-about",
+                    "label": "About Us"
+                  }
+                ],
+                "bgImage": "/images/yoga/hero3.jpg",
+                "bgImageAlt": "Nirvana Yoga Studio"
+              },
+              "missionVision": [
+                {
+                  "id": "mission",
+                  "title": "Our Mission",
+                  "description": "To make authentic yoga, functional fitness, and nervous-system recovery accessible, joyful, and sustainable for modern lives.",
+                  "points": [
+                    "Inclusive classes tailored for beginners through advanced yogis",
+                    "Evidence-informed anatomy paired with classical yogic wisdom",
+                    "Warm, non-judgmental community culture"
+                  ]
+                },
+                {
+                  "id": "vision",
+                  "title": "Our Vision",
+                  "description": "To cultivate healthier, calmer communities where daily movement and mindful breathing become second nature.",
+                  "points": [
+                    "Eco-sustainable studio spaces powered by natural light",
+                    "Mentoring the next generation of RYS-certified teachers",
+                    "Lifelong wellness support across every life stage"
+                  ]
+                }
+              ],
+              "valuesTitle": "Our Core Studio Values",
+              "valuesSubtitle": "Four pillars that guide every class, workshop, and interaction at Nirvana Yoga.",
+              "values": [
+                {
+                  "id": "val-1",
+                  "title": "Ahimsa (Compassionate Movement)",
+                  "description": "We honor every body's unique anatomy, prioritizing longevity over forced shapes."
+                },
+                {
+                  "id": "val-2",
+                  "title": "Prana (Breath First)",
+                  "description": "Breath leads every transition, anchoring focus and fueling sustainable stamina."
+                },
+                {
+                  "id": "val-3",
+                  "title": "Sattva (Pure Environment)",
+                  "description": "Natural wood, living plants, and calm acoustics nurture clarity from the moment you arrive."
+                },
+                {
+                  "id": "val-4",
+                  "title": "Community",
+                  "description": "Growth thrives together—through shared tea, seasonal retreats, and mutual encouragement."
+                }
+              ]
+            }
+          }
+        },
+        "CertificationsPage": {
+          "variants": {
+            "FitnessYogaCertificationsPage": {
+              "banner": {
+                "eyebrow": "Certifications",
+                "title": "Our",
+                "titleAccent": "Certifications",
+                "subtitle": "Nirvana Yoga upholds internationally audited standards across yoga instruction, therapeutic care, and functional fitness.",
+                "paths": [
+                  {
+                    "id": "p-home",
+                    "label": "Home",
+                    "href": "/"
+                  },
+                  {
+                    "id": "p-cert",
+                    "label": "Certifications"
+                  }
+                ],
+                "bgImage": "/images/yoga/hero3.jpg",
+                "bgImageAlt": "Nirvana Yoga Studio"
+              },
+              "verificationTitle": "Why Certification Matters",
+              "verificationSubtitle": "Every credential ensures your practice and teacher training meet rigorous safety, ethics, and anatomical standards.",
+              "verificationPoints": [
+                "All lead instructors hold active E-RYT 500 or ACE certifications",
+                "Curriculum audited annually for anatomical safety and inclusivity",
+                "Graduates eligible for international Yoga Alliance registration"
+              ],
+              "backLabel": "Back to Certifications",
+              "streamsTitle": "Approved Practice & Training Tracks",
+              "stepsTitle": "How to Verify & Enroll",
+              "notFoundTitle": "Accreditation Not Found",
+              "notFoundSubtitle": "The requested accreditation record could not be located.",
+              "certificates": [
+                {
+                  "id": "cert-1",
+                  "title": "200-Hour Vinyasa Teacher Training",
+                  "issuer": "Yoga Alliance RYS 200",
+                  "image": "/images/yoga/cert-doc-1.webp",
+                  "alt": "200-Hour Vinyasa Yoga Teacher Training Certificate"
+                },
+                {
+                  "id": "cert-2",
+                  "title": "500-Hour Master Yoga Lineage",
+                  "issuer": "Yoga Alliance E-RYT 500",
+                  "image": "/images/yoga/cert-doc-2.webp",
+                  "alt": "500-Hour Master Yoga Certification"
+                },
+                {
+                  "id": "cert-3",
+                  "title": "Registered Yoga School Registry",
+                  "issuer": "Yoga Alliance International",
+                  "image": "/images/yoga/cert-doc-3.webp",
+                  "alt": "Registered Yoga School Certificate"
+                },
+                {
+                  "id": "cert-4",
+                  "title": "Clinical Yoga Therapy Protocol",
+                  "issuer": "IAYT Yoga Therapy",
+                  "image": "/images/yoga/cert-doc-4.webp",
+                  "alt": "IAYT Yoga Therapy Certificate"
+                },
+                {
+                  "id": "cert-5",
+                  "title": "Functional Fitness Conditioning",
+                  "issuer": "ACE Fitness Council",
+                  "image": "/images/yoga/cert-doc-5.webp",
+                  "alt": "ACE Functional Conditioning Certificate"
+                },
+                {
+                  "id": "cert-6",
+                  "title": "Pranayama & Sound Healing",
+                  "issuer": "Mindful Breath Guild",
+                  "image": "/images/yoga/cert-doc-6.webp",
+                  "alt": "Pranayama and Sound Healing Certificate"
+                },
+                {
+                  "id": "cert-7",
+                  "title": "Corrective Posture & Mobility",
+                  "issuer": "NASM Movement Council",
+                  "image": "/images/yoga/cert-doc-7.webp",
+                  "alt": "NASM Corrective Exercise Certificate"
+                },
+                {
+                  "id": "cert-8",
+                  "title": "Holistic Prenatal Yoga Care",
+                  "issuer": "Registered Prenatal RPYT",
+                  "image": "/images/yoga/cert-doc-8.webp",
+                  "alt": "Prenatal Yoga Certification"
+                }
+              ]
+            }
+          }
+        },
+        "ClassesPage": {
+          "variants": {
+            "FitnessYogaClassesPage": {
+              "banner": {
+                "eyebrow": "Classes & Training",
+                "title": "Yoga & Fitness",
+                "titleAccent": "Programs",
+                "subtitle": "Explore our full spectrum of daily studio classes, core conditioning tracks, and mindfulness immersions.",
+                "paths": [
+                  {
+                    "id": "p-home",
+                    "label": "Home",
+                    "href": "/"
+                  },
+                  {
+                    "id": "p-classes",
+                    "label": "All Classes"
+                  }
+                ],
+                "bgImage": "/images/yoga/hero3.jpg",
+                "bgImageAlt": "Nirvana Yoga Studio"
+              },
+              "filterAllLabel": "All Classes",
+              "applyButtonLabel": "Book This Class",
+              "backToProgramsLabel": "Back to All Classes",
+              "affiliationLabel": "Accreditation",
+              "durationLabel": "Session Length",
+              "eligibilityLabel": "Who It's For",
+              "highlightsTitle": "Practice Highlights",
+              "careersTitle": "Key Wellness Benefits",
+              "notFoundTitle": "Class Not Found",
+              "notFoundSubtitle": "We could not find the yoga class you are looking for."
+            }
+          }
+        },
+        "InstructorsPage": {
+          "variants": {
+            "FitnessYogaInstructorsPage": {
+              "banner": {
+                "eyebrow": "Our Guiding Masters",
+                "title": "Yoga Masters &",
+                "titleAccent": "Coaches",
+                "subtitle": "Meet the experienced teachers who bring warmth, anatomical precision, and mindfulness to every session.",
+                "paths": [
+                  {
+                    "id": "p-home",
+                    "label": "Home",
+                    "href": "/"
+                  },
+                  {
+                    "id": "p-inst",
+                    "label": "Instructors"
+                  }
+                ],
+                "bgImage": "/images/yoga/hero3.jpg",
+                "bgImageAlt": "Nirvana Yoga Studio"
+              },
+              "backLabel": "Back to All Instructors",
+              "departmentLabel": "Specialty",
+              "experienceLabel": "Experience",
+              "officeHoursLabel": "Consultation Hours",
+              "subjectsTitle": "Classes & Workshops Led",
+              "notFoundTitle": "Instructor Not Found",
+              "notFoundSubtitle": "The requested instructor profile could not be found."
+            }
+          }
+        },
+        "MembershipPage": {
+          "variants": {
+            "FitnessYogaMembershipPage": {
+              "banner": {
+                "eyebrow": "Membership",
+                "title": "Membership",
+                "titleAccent": "Plans",
+                "subtitle": "Simple, flexible passes to start your yoga practice and stay consistent every week.",
+                "paths": [
+                  {
+                    "id": "p-home",
+                    "label": "Home",
+                    "href": "/"
+                  },
+                  {
+                    "id": "p-mem",
+                    "label": "Membership Plans"
+                  }
+                ],
+                "bgImage": "/images/yoga/hero3.jpg",
+                "bgImageAlt": "Nirvana Yoga Studio"
+              },
+              "stepsEyebrow": "How It Works",
+              "stepsTitle": "3 Easy Steps to",
+              "stepsTitleAccent": "Get Started",
+              "steps": [
+                {
+                  "id": "step-1",
+                  "stepNumber": "01",
+                  "title": "Pick a Plan",
+                  "description": "Choose our 7-day intro pass, monthly unlimited, or a 10-class pack."
+                },
+                {
+                  "id": "step-2",
+                  "stepNumber": "02",
+                  "title": "Book Your First Class",
+                  "description": "Reserve a morning, midday, or evening slot that fits your routine."
+                },
+                {
+                  "id": "step-3",
+                  "stepNumber": "03",
+                  "title": "Step Onto the Mat",
+                  "description": "Arrive 10 minutes early—mats, props, and herbal tea are ready for you."
+                }
+              ],
+              "scholarshipsEyebrow": "Flexible Options",
+              "scholarshipsTitle": "Choose Your",
+              "scholarshipsTitleAccent": "Yoga Pass",
+              "scholarships": [
+                {
+                  "id": "tier-1",
+                  "title": "7-Day Intro Pass",
+                  "criteria": "New Members • Unlimited Classes",
+                  "benefit": "$29 — Try all yoga & fitness styles for a full week"
+                },
+                {
+                  "id": "tier-2",
+                  "title": "Monthly Unlimited",
+                  "criteria": "Most Popular • Best Value",
+                  "benefit": "$129 / month — Unlimited classes + 2 guest passes"
+                },
+                {
+                  "id": "tier-3",
+                  "title": "10-Class Pack",
+                  "criteria": "Valid 6 Months • Flexible",
+                  "benefit": "$160 — Drop in anytime with mat & towel included"
+                }
+              ]
+            }
+          }
+        },
+        "ContactPage": {
+          "variants": {
+            "FitnessYogaContactPage": {
+              "banner": {
+                "eyebrow": "Connect With Us",
+                "title": "Visit Nirvana",
+                "titleAccent": "Yoga Studio",
+                "subtitle": "Questions about classes, private sessions, or teacher training? Our studio concierge is happy to help.",
+                "paths": [
+                  {
+                    "id": "p-home",
+                    "label": "Home",
+                    "href": "/"
+                  },
+                  {
+                    "id": "p-contact",
+                    "label": "Contact"
+                  }
+                ],
+                "bgImage": "/images/yoga/hero3.jpg",
+                "bgImageAlt": "Nirvana Yoga Studio"
+              },
+              "officeHoursTitle": "Studio Hours",
+              "officeHours": "Mon – Sun: 6:00 AM – 9:00 PM",
+              "helplineTitle": "Concierge Desk",
+              "helplineNote": "Walk-ins welcome daily for studio tours and herbal tea."
+            }
+          }
+        },
+        "TransformationsPage": {
+          "variants": {
+            "FitnessYogaTransformationsPage": {
+              "banner": {
+                "eyebrow": "Transformations",
+                "title": "Member",
+                "titleAccent": "Transformations",
+                "subtitle": "Real stories of strength, better posture, and stress relief from our studio members.",
+                "paths": [
+                  {
+                    "id": "p-home",
+                    "label": "Home",
+                    "href": "/"
+                  },
+                  {
+                    "id": "p-trans",
+                    "label": "Transformations"
+                  }
+                ],
+                "bgImage": "/images/yoga/hero3.jpg",
+                "bgImageAlt": "Nirvana Yoga Studio"
+              },
+              "introTitle": "Real Progress on the Mat",
+              "introSubtitle": "Consistent yoga practice improves mobility, energy, sleep, and everyday confidence.",
+              "ctaLabel": "Start Your Journey",
+              "ctaHref": "/membership",
+              "items": [
+                {
+                  "id": "tr-1",
+                  "badge": "Posture & Back Relief",
+                  "title": "Elena M. — Pain-Free Back in 12 Weeks",
+                  "meta": "Classic Hatha + Yin • 4x Weekly",
+                  "description": "Overcame years of desk stiffness through gentle Hatha alignment and evening Yin stretches.",
+                  "points": [
+                    "Pain-free daily posture",
+                    "Deeper flexibility",
+                    "Better sleep"
+                  ],
+                  "image": "/images/yoga/yoga-hatha.jpg",
+                  "imageAlt": "Hatha yoga posture practice"
+                },
+                {
+                  "id": "tr-2",
+                  "badge": "Core & Strength",
+                  "title": "Rohan K. — Stronger Core & Mobility",
+                  "meta": "Power Yoga + Vinyasa • 3x Weekly",
+                  "description": "Added Power Yoga Sculpt to his running routine to build hip stability and faster recovery.",
+                  "points": [
+                    "Stronger core & balance",
+                    "Faster post-run recovery",
+                    "Zero knee strain"
+                  ],
+                  "image": "/images/yoga/yoga-power.jpg",
+                  "imageAlt": "Power yoga core conditioning"
+                },
+                {
+                  "id": "tr-3",
+                  "badge": "Stress & Sleep",
+                  "title": "Sophia L. — Calm Focus Every Day",
+                  "meta": "Pranayama + Meditation • Daily",
+                  "description": "Built a simple 10-minute morning breathing habit to manage work stress and sleep deeply.",
+                  "points": [
+                    "7+ hours restful sleep",
+                    "Calmer daily focus",
+                    "Consistent breath habit"
+                  ],
+                  "image": "/images/yoga/yoga-meditation.jpg",
+                  "imageAlt": "Seated meditation and breathwork"
+                }
+              ]
+            }
+          }
+        },
+        "AssessmentsPage": {
+          "variants": {
+            "FitnessYogaAssessmentsPage": {
+              "banner": {
+                "eyebrow": "Assessments",
+                "title": "Posture & Mobility",
+                "titleAccent": "Assessments",
+                "subtitle": "Understand your flexibility, joint range, and breathing rhythm before choosing your weekly yoga plan.",
+                "paths": [
+                  {
+                    "id": "p-home",
+                    "label": "Home",
+                    "href": "/"
+                  },
+                  {
+                    "id": "p-assess",
+                    "label": "Assessments"
+                  }
+                ],
+                "bgImage": "/images/yoga/hero3.jpg",
+                "bgImageAlt": "Nirvana Yoga Studio"
+              },
+              "introTitle": "4-Step Yoga & Mobility Checkup",
+              "introSubtitle": "Our 30-minute 1-on-1 screen helps you practice safely, use the right props, and progress at your own pace.",
+              "ctaLabel": "Book Free Assessment",
+              "ctaHref": "/contact",
+              "items": [
+                {
+                  "id": "as-1",
+                  "badge": "Step 01",
+                  "title": "Spinal & Shoulder Mobility",
+                  "meta": "10 Mins • Alignment Check",
+                  "description": "Gentle range-of-motion check for thoracic spine, neck, and overhead shoulder reach.",
+                  "points": [
+                    "Desk posture relief",
+                    "Block & strap sizing",
+                    "Safe backbend cues"
+                  ]
+                },
+                {
+                  "id": "as-2",
+                  "badge": "Step 02",
+                  "title": "Hip & Hamstring Flexibility",
+                  "meta": "10 Mins • Lower Body",
+                  "description": "Evaluates hip-flexor tightness, pelvic tilt, and safe knee alignment in standing flows.",
+                  "points": [
+                    "Squat & lunge depth",
+                    "Lower-back protection",
+                    "Bolster support options"
+                  ]
+                },
+                {
+                  "id": "as-3",
+                  "badge": "Step 03",
+                  "title": "Breath Capacity & Core Stability",
+                  "meta": "10 Mins • Breath & Core",
+                  "description": "Checks diaphragmatic breathing rhythm and deep core engagement under light isometric holds.",
+                  "points": [
+                    "Pranayama baseline",
+                    "Plank alignment",
+                    "Energy & focus habits"
+                  ]
+                },
+                {
+                  "id": "as-4",
+                  "badge": "Step 04",
+                  "title": "Personal Weekly Class Plan",
+                  "meta": "Custom Recommendation",
+                  "description": "Receive a balanced weekly mix of active flows, strength, and restorative Yin classes.",
+                  "points": [
+                    "Beginner: Classic Hatha + Yin",
+                    "Strength: Power Sculpt + Vinyasa",
+                    "Calm: Pranayama + Yin"
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        "SchedulePage": {
+          "variants": {
+            "FitnessYogaSchedulePage": {
+              "banner": {
+                "eyebrow": "Schedule",
+                "title": "Class",
+                "titleAccent": "Schedule",
+                "subtitle": "Morning, midday, and evening yoga & fitness classes running 7 days a week.",
+                "paths": [
+                  {
+                    "id": "p-home",
+                    "label": "Home",
+                    "href": "/"
+                  },
+                  {
+                    "id": "p-sched",
+                    "label": "Schedule"
+                  }
+                ],
+                "bgImage": "/images/yoga/hero3.jpg",
+                "bgImageAlt": "Nirvana Yoga Studio"
+              },
+              "introTitle": "Daily Studio Timetable",
+              "introSubtitle": "Choose a morning energizer, midday core reset, or evening restorative session.",
+              "ctaLabel": "Book Mat",
+              "ctaHref": "/membership",
+              "items": [
+                {
+                  "id": "sch-1",
+                  "badge": "6:30 AM – 7:30 AM",
+                  "title": "Sunrise Classical Hatha",
+                  "meta": "Morning • Mon – Sun • Main Yoga Hall",
+                  "description": "Gentle morning alignment, foundational postures, and guided breathing to wake up the spine.",
+                  "points": [
+                    "Beginner Friendly",
+                    "Ananya Sharma"
+                  ]
+                },
+                {
+                  "id": "sch-2",
+                  "badge": "8:00 AM – 9:00 AM",
+                  "title": "Dynamic Vinyasa Flow",
+                  "meta": "Morning • Mon – Sun • Main Yoga Hall",
+                  "description": "Breath-synchronized standing and balancing sequences to build strength, stamina, and fluidity.",
+                  "points": [
+                    "All Levels",
+                    "Meera Kapoor"
+                  ]
+                },
+                {
+                  "id": "sch-3",
+                  "badge": "9:30 AM – 10:15 AM",
+                  "title": "Pranayama & Guided Meditation",
+                  "meta": "Morning • Tue – Sun • Quiet Studio",
+                  "description": "Focused breath regulation and seated stillness to sharpen clarity and calm the nervous system.",
+                  "points": [
+                    "No Experience Needed",
+                    "Dev Patel"
+                  ]
+                },
+                {
+                  "id": "sch-4",
+                  "badge": "12:15 PM – 1:00 PM",
+                  "title": "Express Mobility & Desk Reset",
+                  "meta": "Midday • Mon – Fri • Main Yoga Hall",
+                  "description": "45-minute targeted shoulder, hip, and lower-back release designed for busy workdays.",
+                  "points": [
+                    "45 Mins",
+                    "Marcus Vance"
+                  ]
+                },
+                {
+                  "id": "sch-5",
+                  "badge": "4:30 PM – 5:25 PM",
+                  "title": "Power Yoga & Core Sculpt",
+                  "meta": "Midday • Mon – Sat • Warm Studio",
+                  "description": "Athletic yoga paired with functional core conditioning for total-body tone and endurance.",
+                  "points": [
+                    "Intermediate",
+                    "Marcus Vance"
+                  ]
+                },
+                {
+                  "id": "sch-6",
+                  "badge": "7:30 PM – 8:45 PM",
+                  "title": "Candlelit Yin & Sound Bath",
+                  "meta": "Evening • Daily • Quiet Studio",
+                  "description": "Long-held bolster-supported stretches paired with crystal singing bowls for deep recovery.",
+                  "points": [
+                    "Deep Recovery",
+                    "Elena Rostova"
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        "WorkshopsPage": {
+          "variants": {
+            "FitnessYogaWorkshopsPage": {
+              "banner": {
+                "eyebrow": "Deepen Your Practice",
+                "title": "Workshops &",
+                "titleAccent": "Retreats",
+                "subtitle": "Weekend intensives, crystal sound baths, and nature immersions led by visiting and resident masters.",
+                "paths": [
+                  {
+                    "id": "p-home",
+                    "label": "Home",
+                    "href": "/"
+                  },
+                  {
+                    "id": "p-work",
+                    "label": "Workshops"
+                  }
+                ],
+                "bgImage": "/images/yoga/hero3.jpg",
+                "bgImageAlt": "Nirvana Yoga Studio"
+              },
+              "introTitle": "Upcoming Studio Events",
+              "introSubtitle": "Reserve your spot early—workshops are capped at 18 mats for personal attention.",
+              "ctaLabel": "Reserve Workshop Seat",
+              "ctaHref": "/contact",
+              "items": [
+                {
+                  "id": "ev-1",
+                  "badge": "Saturday • 4:00 PM",
+                  "title": "Full Moon Sound Bath & Yin Immersion",
+                  "meta": "90 Mins • Elena Rostova & Dev Patel",
+                  "description": "A deeply restorative evening pairing supported Yin postures with live Tibetan and crystal singing bowls.",
+                  "points": [
+                    "Organic lavender eye pillows provided",
+                    "Guided Yoga Nidra finale",
+                    "Herbal elixir reception"
+                  ]
+                },
+                {
+                  "id": "ev-2",
+                  "badge": "Next Weekend • 10:00 AM",
+                  "title": "Arm Balances & Core Mechanics Lab",
+                  "meta": "2 Hours • Marcus Vance",
+                  "description": "Demystify Crow, Side Plank variations, and safe inversion prep using progressive drills and wall props.",
+                  "points": [
+                    "Step-by-step wrist warmups",
+                    "Partner spotting techniques",
+                    "Take-home drill sheet"
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        "CommunityPage": {
+          "variants": {
+            "FitnessYogaCommunityPage": {
+              "banner": {
+                "eyebrow": "Community",
+                "title": "Nirvana",
+                "titleAccent": "Community",
+                "subtitle": "Connect with fellow practitioners through group classes, tea meetups, and weekend events.",
+                "paths": [
+                  {
+                    "id": "p-home",
+                    "label": "Home",
+                    "href": "/"
+                  },
+                  {
+                    "id": "p-comm",
+                    "label": "Community"
+                  }
+                ],
+                "bgImage": "/images/yoga/hero3.jpg",
+                "bgImageAlt": "Nirvana Yoga Studio"
+              },
+              "introTitle": "Practice Together, Grow Together",
+              "introSubtitle": "Our studio is a welcoming space where beginners, regulars, and teachers support one another.",
+              "ctaLabel": "Join Our Studio",
+              "ctaHref": "/membership",
+              "items": [
+                {
+                  "id": "com-1",
+                  "badge": "Monthly Meetup",
+                  "title": "First-Friday Tea & Social Hour",
+                  "meta": "Free for All Members",
+                  "description": "Stay after Friday evening class for warm herbal tea, light snacks, and friendly conversation.",
+                  "points": [
+                    "Open Q&A with teachers",
+                    "Complimentary herbal tea",
+                    "Beginner friendly"
+                  ],
+                  "image": "/images/yoga/yoga-lounge.jpg",
+                  "imageAlt": "Nirvana Yoga herbal tea lounge"
+                },
+                {
+                  "id": "com-2",
+                  "badge": "Weekend Outdoor",
+                  "title": "Sunday Morning Group Flow",
+                  "meta": "Every Sunday • 8:30 AM",
+                  "description": "An uplifting all-levels community Vinyasa session to start your Sunday refreshed together.",
+                  "points": [
+                    "All levels welcome",
+                    "Bring a friend pass",
+                    "Relaxed group pace"
+                  ],
+                  "image": "/images/yoga/yoga-retreat.jpg",
+                  "imageAlt": "Group outdoor yoga deck"
+                }
+              ]
+            }
+          }
+        },
+        "ResourcesPage": {
+          "variants": {
+            "FitnessYogaResourcesPage": {
+              "banner": {
+                "eyebrow": "Resources",
+                "title": "Yoga",
+                "titleAccent": "Resources",
+                "subtitle": "Guided breathwork notes, posture study guides, and home recovery tips curated by our instructors.",
+                "paths": [
+                  {
+                    "id": "p-home",
+                    "label": "Home",
+                    "href": "/"
+                  },
+                  {
+                    "id": "p-lib",
+                    "label": "Resources"
+                  }
+                ],
+                "bgImage": "/images/yoga/hero3.jpg",
+                "bgImageAlt": "Nirvana Yoga Studio"
+              },
+              "introTitle": "Study & Home Practice Library",
+              "introSubtitle": "Browse our curated yoga guides by topic to support your studio sessions at home.",
+              "ctaLabel": "Explore Classes",
+              "ctaHref": "/classes",
+              "items": [
+                {
+                  "id": "res-1",
+                  "badge": "Breathwork",
+                  "title": "Nadi Shodhana & Box Breathing Guide",
+                  "meta": "10 Mins Daily • All Levels",
+                  "description": "Step-by-step alternate nostril and 4-4-4-4 box breathing techniques to calm the mind before sleep or work.",
+                  "points": [
+                    "Sit tall on a cushion",
+                    "Inhale 4 counts, exhale 6 counts",
+                    "Repeat 6–8 slow rounds"
+                  ],
+                  "image": "/images/yoga/yoga-meditation.jpg",
+                  "imageAlt": "Seated breathwork and meditation practice"
+                },
+                {
+                  "id": "res-2",
+                  "badge": "Alignment",
+                  "title": "Foundational Standing Poses & Props",
+                  "meta": "Study Guide • Beginners",
+                  "description": "How to use cork blocks and straps in Warrior II, Triangle, and Forward Fold for joint-safe alignment.",
+                  "points": [
+                    "Keep front knee over ankle",
+                    "Lengthen spine before folding",
+                    "Use blocks to bring floor closer"
+                  ],
+                  "image": "/images/yoga/yoga-hatha.jpg",
+                  "imageAlt": "Classical Hatha alignment practice"
+                },
+                {
+                  "id": "res-3",
+                  "badge": "Recovery",
+                  "title": "Evening Yin Sequence for Deep Sleep",
+                  "meta": "20 Mins • Bedtime Routine",
+                  "description": "Three bolster-supported floor poses—Butterfly, Sphinx, and Legs-Up-the-Wall—to release lower-back tension.",
+                  "points": [
+                    "Hold each pose 3–4 minutes",
+                    "Breathe softly through the nose",
+                    "Dim lights and silence screens"
+                  ],
+                  "image": "/images/yoga/yoga-yin.jpg",
+                  "imageAlt": "Restorative Yin yoga with bolsters"
+                },
+                {
+                  "id": "res-4",
+                  "badge": "Nutrition",
+                  "title": "Herbal Hydration & Post-Class Rituals",
+                  "meta": "Wellness Notes • Daily",
+                  "description": "Simple warm tulsi, ginger, and lemon infusions to rehydrate gently after heated Vinyasa or Power Sculpt.",
+                  "points": [
+                    "Sip warm tea 15 mins post-class",
+                    "Avoid ice-cold drinks immediately",
+                    "Pair with light whole foods"
+                  ],
+                  "image": "/images/yoga/yoga-lounge.jpg",
+                  "imageAlt": "Organic herbal tea lounge"
+                }
+              ]
+            }
+          }
+        },
+        "RetreatsPage": {
+          "variants": {
+            "FitnessYogaRetreatsPage": {
+              "banner": {
+                "eyebrow": "Retreats",
+                "title": "Yoga",
+                "titleAccent": "Retreats",
+                "subtitle": "Disconnect from daily stress and recharge with our guided weekend and multi-day wellness retreats.",
+                "bgImage": "/images/yoga/hero3.jpg",
+                "bgImageAlt": "Nirvana Yoga Studio",
+                "paths": [
+                  {
+                    "id": "p-home",
+                    "label": "Home",
+                    "href": "/"
+                  },
+                  {
+                    "id": "p-ret",
+                    "label": "Retreats"
+                  }
+                ]
+              },
+              "introTitle": "Explore Our Yoga Retreats",
+              "introSubtitle": "Choose from 8 curated immersions combining daily practice, breathwork, wholesome meals, and restorative rest.",
+              "ctaLabel": "Inquire Now",
+              "ctaHref": "/contact",
+              "items": [
+                {
+                  "id": "ret-1",
+                  "badge": "3 Days • 2 Nights",
+                  "title": "Forest Cedar Deck Weekend Reset",
+                  "meta": "Autumn & Spring • All Levels",
+                  "description": "Sunrise Vinyasa, guided forest walks, sound healing, and peaceful eco-cabin stays surrounded by nature.",
+                  "points": [
+                    "Organic meals",
+                    "Nature trails",
+                    "Beginner friendly"
+                  ],
+                  "image": "/images/yoga/yoga-retreat.jpg",
+                  "imageAlt": "Outdoor cedar yoga retreat deck in forest"
+                },
+                {
+                  "id": "ret-2",
+                  "badge": "5 Days • 4 Nights",
+                  "title": "Pranayama & Silence Immersion",
+                  "meta": "Small Group • Max 14 Guests",
+                  "description": "A calm deep-dive into breathwork, gentle Hatha alignment, journaling, and a refreshing digital detox.",
+                  "points": [
+                    "Daily breathwork",
+                    "Quiet mornings",
+                    "Guided reflection"
+                  ],
+                  "image": "/images/yoga/yoga-meditation.jpg",
+                  "imageAlt": "Seated meditation and pranayama practice"
+                },
+                {
+                  "id": "ret-3",
+                  "badge": "4 Days • 3 Nights",
+                  "title": "Vinyasa Flow & Core Vitality Retreat",
+                  "meta": "Energizing • Intermediate",
+                  "description": "Dynamic morning flows paired with functional core conditioning and evening recovery sessions.",
+                  "points": [
+                    "2x daily classes",
+                    "Mobility drills",
+                    "Recovery lounge"
+                  ],
+                  "image": "/images/yoga/yoga-vinyasa.jpg",
+                  "imageAlt": "Dynamic Vinyasa Warrior II flow"
+                },
+                {
+                  "id": "ret-4",
+                  "badge": "3 Days • 2 Nights",
+                  "title": "Yin, Sound Bath & Deep Sleep Escape",
+                  "meta": "Restorative • All Levels",
+                  "description": "Melt away tension with bolster-supported Yin yoga, crystal singing bowls, and Yoga Nidra.",
+                  "points": [
+                    "Sound healing",
+                    "Deep relaxation",
+                    "Herbal teas"
+                  ],
+                  "image": "/images/yoga/yoga-yin.jpg",
+                  "imageAlt": "Restorative Yin yoga with linen bolsters"
+                },
+                {
+                  "id": "ret-5",
+                  "badge": "7 Days • 6 Nights",
+                  "title": "Classical Hatha & Philosophy Immersion",
+                  "meta": "Foundational • All Levels",
+                  "description": "Explore traditional Hatha postures, alignment workshops, and practical yogic lifestyle habits.",
+                  "points": [
+                    "Posture clinics",
+                    "Alignment cues",
+                    "Study circles"
+                  ],
+                  "image": "/images/yoga/yoga-hatha.jpg",
+                  "imageAlt": "Classic Hatha yoga Tree Pose"
+                },
+                {
+                  "id": "ret-6",
+                  "badge": "4 Days • 3 Nights",
+                  "title": "Athletic Power & Mobility Camp",
+                  "meta": "High Energy • Fitness Focus",
+                  "description": "Build lean strength, stamina, and joint resilience through athletic power yoga and mobility labs.",
+                  "points": [
+                    "Strength focus",
+                    "Joint mobility",
+                    "Active recovery"
+                  ],
+                  "image": "/images/yoga/yoga-power.jpg",
+                  "imageAlt": "Athletic power yoga and core conditioning"
+                },
+                {
+                  "id": "ret-7",
+                  "badge": "3 Days • 2 Nights",
+                  "title": "Herbal Nutrition & Mindful Living",
+                  "meta": "Holistic Wellness • All Levels",
+                  "description": "Gentle daily movement paired with plant-forward culinary workshops and herbal tea blending.",
+                  "points": [
+                    "Tea workshops",
+                    "Plant-based meals",
+                    "Mindful eating"
+                  ],
+                  "image": "/images/yoga/yoga-lounge.jpg",
+                  "imageAlt": "Organic herbal tea bar and lounge"
+                },
+                {
+                  "id": "ret-8",
+                  "badge": "5 Days • 4 Nights",
+                  "title": "Sunlit Studio & Garden Renewal",
+                  "meta": "Seasonal • All Levels",
+                  "description": "A balanced week of morning flows, afternoon breathwork, and restful garden evenings.",
+                  "points": [
+                    "Full board",
+                    "All props included",
+                    "Personal check-in"
+                  ],
+                  "image": "/images/yoga/yoga-sanctuary.jpg",
+                  "imageAlt": "Sunlit yoga studio overlooking garden"
+                }
+              ]
+            }
+          }
+        },
+        "MindfulnessPage": {
+          "variants": {
+            "FitnessYogaMindfulnessPage": {
+              "banner": {
+                "eyebrow": "Evidence-Based Calm",
+                "title": "Mindfulness &",
+                "titleAccent": "Breathwork Science",
+                "subtitle": "Exploring how consistent yoga, fascia release, and pranayama transform nervous system health.",
+                "paths": [
+                  {
+                    "id": "p-home",
+                    "label": "Home",
+                    "href": "/"
+                  },
+                  {
+                    "id": "p-mind",
+                    "label": "Breathwork Science"
+                  }
+                ],
+                "bgImage": "/images/yoga/hero3.jpg",
+                "bgImageAlt": "Nirvana Yoga Studio"
+              },
+              "introTitle": "Where Tradition Meets Physiology",
+              "introSubtitle": "Our curriculum integrates modern vagus-nerve research, heart-rate variability, and joint biomechanics.",
+              "ctaLabel": "Join a Breathwork Class",
+              "ctaHref": "/classes",
+              "items": [
+                {
+                  "id": "sci-1",
+                  "badge": "Nervous System",
+                  "title": "Vagal Tone & Slow Exhale Protocols",
+                  "meta": "Pranayama Research Track",
+                  "description": "Controlled extended exhales stimulate the parasympathetic nervous system, lowering cortisol and calming heart rate.",
+                  "points": [
+                    "Measured HRV improvements",
+                    "Reduced evening anxiety",
+                    "Better emotional regulation"
+                  ]
+                },
+                {
+                  "id": "sci-2",
+                  "badge": "Biomechanics",
+                  "title": "Fascial Hydration & Yin Loading",
+                  "meta": "Restorative Mobility Study",
+                  "description": "Gentle 3-minute sustained holds hydrate connective tissue and restore natural joint range without strain.",
+                  "points": [
+                    "Eases chronic lower-back tightness",
+                    "Supports healthy aging",
+                    "Balances intense strength workouts"
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        "DownloadsPage": {
+          "variants": {
+            "FitnessYogaDownloadsPage": {
+              "banner": {
+                "eyebrow": "Downloads",
+                "title": "Practice",
+                "titleAccent": "Downloads",
+                "subtitle": "Free printable PDF checklists, morning sequences, and weekly yoga planners ready to download.",
+                "paths": [
+                  {
+                    "id": "p-home",
+                    "label": "Home",
+                    "href": "/"
+                  },
+                  {
+                    "id": "p-dl",
+                    "label": "Downloads"
+                  }
+                ],
+                "bgImage": "/images/yoga/hero3.jpg",
+                "bgImageAlt": "Nirvana Yoga Studio"
+              },
+              "introTitle": "Printable Yoga PDFs & Planners",
+              "introSubtitle": "Click any guide below to download a clean printable PDF copy for your home practice.",
+              "ctaLabel": "Download PDF",
+              "ctaHref": "/contact",
+              "items": [
+                {
+                  "id": "dl-1",
+                  "badge": "PDF • 2 Pages",
+                  "title": "First-Week Studio Prep Checklist",
+                  "meta": "/downloads/nirvana-beginner-checklist.pdf",
+                  "description": "What to wear, hydration tips, prop basics, and how to choose your first three studio classes.",
+                  "points": [
+                    "Beginner Friendly",
+                    "Printable A4"
+                  ]
+                },
+                {
+                  "id": "dl-2",
+                  "badge": "PDF • 4 Pages",
+                  "title": "15-Minute Morning Sun Salutation",
+                  "meta": "/downloads/nirvana-morning-sun-salutation.pdf",
+                  "description": "Step-by-step Surya Namaskar flow with inhale/exhale cues you can practice anywhere.",
+                  "points": [
+                    "Morning Flow",
+                    "Illustrated Cues"
+                  ]
+                },
+                {
+                  "id": "dl-3",
+                  "badge": "PDF • 1 Page",
+                  "title": "30-Day Breathwork & Meditation Tracker",
+                  "meta": "/downloads/nirvana-pranayama-tracker.pdf",
+                  "description": "Blank printable habit log to track your daily 5-minute pranayama and mindfulness sessions.",
+                  "points": [
+                    "Blank Tracker",
+                    "Daily Habit"
+                  ]
+                },
+                {
+                  "id": "dl-4",
+                  "badge": "PDF • 2 Pages",
+                  "title": "Weekly Yoga & Recovery Planner",
+                  "meta": "/downloads/nirvana-weekly-practice-planner.pdf",
+                  "description": "Blank weekly template to balance active Vinyasa, Power Sculpt, and restorative Yin rest days.",
+                  "points": [
+                    "Blank Planner",
+                    "Weekly Schedule"
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        "FaqPage": {
+          "variants": {
+            "FitnessYogaFaqPage": {
+              "eyebrow": "Clear Answers",
+              "title": "Frequently Asked",
+              "titleAccent": "Questions",
+              "subtitle": "Everything you want to know about classes, memberships, beginner readiness, and teacher training.",
+              "paths": [
+                {
+                  "id": "p-home",
+                  "label": "Home",
+                  "href": "/"
+                },
+                {
+                  "id": "p-faq",
+                  "label": "FAQ"
+                }
+              ],
+              "bgImage": "/images/yoga/hero3.jpg",
+              "bgImageAlt": "Nirvana Yoga Studio"
+            }
+          }
+        },
+        "BlogPage": {
+          "variants": {
+            "FitnessYogaBlogPage": {
+              "banner": {
+                "eyebrow": "Nirvana Journal",
+                "title": "Wellness &",
+                "titleAccent": "Mindfulness Blog",
+                "subtitle": "Thoughtful essays on yoga alignment, breathwork science, nutrition, and calm living.",
+                "paths": [
+                  {
+                    "id": "p-home",
+                    "label": "Home",
+                    "href": "/"
+                  },
+                  {
+                    "id": "p-blog",
+                    "label": "Blog"
+                  }
+                ],
+                "bgImage": "/images/yoga/hero3.jpg",
+                "bgImageAlt": "Nirvana Yoga Studio"
+              },
+              "homeEyebrow": "Our Blog",
+              "homeTitleWhite": "Latest",
+              "homeTitleAccent": "Blog Posts",
+              "homeSubtitle": "Practical insights on movement, recovery, and breath from our resident yoga masters.",
+              "viewAllLabel": "Read All Articles",
+              "readMoreLabel": "Read Article",
+              "backLabel": "Back to Blog",
+              "takeawaysTitle": "Key Practice Takeaways",
+              "moreArticlesTitle": "More From the Journal",
+              "notFoundTitle": "Article Not Found",
+              "notFoundSubtitle": "The journal article you requested could not be found.",
+              "articles": [
+                {
+                  "id": "morning-pranayama-ritual",
+                  "category": "Breathwork",
+                  "date": "December 04, 2026",
+                  "readTime": "4 Min Read",
+                  "author": "Ananya Sharma",
+                  "title": "5 Minutes of Morning Pranayama That Resets Your Entire Day",
+                  "excerpt": "Before reaching for coffee or checking notifications, three simple breathing ratios can anchor your focus and steady your energy.",
+                  "paragraphs": [
+                    "Most mornings begin in a reactive rush—scrolling headlines before our feet even touch the floor. Classical yogic tradition invites a gentler threshold: five quiet minutes of conscious breathing.",
+                    "By lengthening your exhale just two counts longer than your inhale, you signal safety to the vagus nerve, easing morning cortisol spikes while sharpening mental clarity.",
+                    "Start seated on the edge of your bed or a cork mat with Nadi Shodhana (alternate nostril breathing) for six slow rounds, followed by three minutes of effortless nasal awareness."
+                  ],
+                  "takeaways": [
+                    "Practice before caffeine or screen time",
+                    "Keep shoulders soft and jaw unclenched",
+                    "Aim for consistency—5 minutes daily beats 45 minutes once a week"
+                  ],
+                  "image": "/images/yoga/yoga-meditation.jpg",
+                  "alt": "Seated morning meditation and pranayama practice"
+                },
+                {
+                  "id": "yin-vs-vinyasa-balance",
+                  "category": "Movement",
+                  "date": "November 26, 2026",
+                  "readTime": "5 Min Read",
+                  "author": "Elena Rostova",
+                  "title": "Why Pairing Power Vinyasa with Yin Yoga Unlocks Faster Recovery",
+                  "excerpt": "Strength builds through challenge, but mobility and longevity blossom when active muscular work meets slow fascial release.",
+                  "paragraphs": [
+                    "High-energy Vinyasa and Power Sculpt classes fire up fast-twitch muscles, build bone density, and elevate cardiovascular stamina. Yet without intentional recovery, connective tissues gradually stiffen.",
+                    "Yin Yoga works in the opposite, complementary direction: muscles stay relaxed while gentle, bolster-supported holds target deep fascia, ligaments, and joint capsules.",
+                    "Blending two dynamic sessions with one evening Yin class each week keeps shoulders, hips, and lower backs supple—helping you move stronger for decades."
+                  ],
+                  "takeaways": [
+                    "Alternate intense strength days with restorative Yin",
+                    "Use linen bolsters so muscles can truly let go",
+                    "Listen to sensation—never force a joint past ease"
+                  ],
+                  "image": "/images/yoga/yoga-yin.jpg",
+                  "alt": "Restorative Yin yoga supported by linen bolsters"
+                },
+                {
+                  "id": "ergonomic-spine-reset",
+                  "category": "Alignment",
+                  "date": "November 14, 2026",
+                  "readTime": "4 Min Read",
+                  "author": "Marcus Vance",
+                  "title": "The 3-Pose Desk Reset for Healthy Shoulders & Lower Back",
+                  "excerpt": "Hours at a laptop subtly round the upper spine and tighten hip flexors. Here is how to reverse desk posture in under ten minutes.",
+                  "paragraphs": [
+                    "Modern work keeps us seated in static flexion for eight or more hours a day. Over time, the chest tightens, deep core stabilizers switch off, and the lower back compensates.",
+                    "A brief midday sequence—Cat-Cow spinal waves, Supported Thoracic Opener over a rolled blanket, and Low Crescent Lunge—restores natural spinal curves and wakes up glutes and core.",
+                    "Join our 12:15 PM Express Mobility sessions or keep a cork block beside your desk for an effortless afternoon reset."
+                  ],
+                  "takeaways": [
+                    "Move the spine in all 6 directions daily",
+                    "Open hip flexors to relieve lower-back tension",
+                    "Breathe into the side ribs during chest openers"
+                  ],
+                  "image": "/images/yoga/yoga-hatha.jpg",
+                  "alt": "Classic Hatha alignment for healthy spine posture"
+                },
+                {
+                  "id": "herbal-hydration-recovery",
+                  "category": "Holistic Living",
+                  "date": "November 02, 2026",
+                  "readTime": "3 Min Read",
+                  "author": "Dev Patel",
+                  "title": "Mindful Recovery: Herbal Infusions & Post-Practice Rituals",
+                  "excerpt": "What happens in the 30 minutes after savasana is just as nourishing as the movement on your mat.",
+                  "paragraphs": [
+                    "Rushing straight from savasana into traffic undoes half the calm you just cultivated. At Nirvana Yoga, our herbal tea lounge was designed as a gentle bridge back into the world.",
+                    "Warm tulsi, ginger, and chamomile infusions support digestion, rehydrate tissues gently, and invite unhurried conversation with fellow practitioners.",
+                    "Give yourself ten quiet minutes with a warm ceramic cup after your next class—you'll notice the calm stays with you all evening."
+                  ],
+                  "takeaways": [
+                    "Rehydrate with warm herbal tea after heated flows",
+                    "Allow 5–10 minutes of screen-free transition post-class",
+                    "Connect with your studio community in the lounge"
+                  ],
+                  "image": "/images/yoga/yoga-lounge.jpg",
+                  "alt": "Organic herbal tea lounge at Nirvana Yoga"
+                }
+              ]
+            }
+          }
+        },
+        "PrivacyPage": {
+          "variants": {
+            "FitnessYogaPrivacyPage": {
+              "banner": {
+                "eyebrow": "Trust & Care",
+                "title": "Privacy",
+                "titleAccent": "Policy",
+                "subtitle": "How Nirvana Yoga safeguards your personal information, health preferences, and studio records.",
+                "paths": [
+                  {
+                    "id": "p-home",
+                    "label": "Home",
+                    "href": "/"
+                  },
+                  {
+                    "id": "p-priv",
+                    "label": "Privacy Policy"
+                  }
+                ],
+                "bgImage": "/images/yoga/hero3.jpg",
+                "bgImageAlt": "Nirvana Yoga Studio"
+              },
+              "lastUpdated": "Last Updated: December 2026",
+              "sections": [
+                {
+                  "id": "priv-1",
+                  "heading": "1. Information We Collect",
+                  "body": "We collect only the contact details and voluntary wellness preferences you share when booking a trial session, enrolling in a membership, or requesting instructor support."
+                },
+                {
+                  "id": "priv-2",
+                  "heading": "2. How We Use Your Data",
+                  "body": "Your information is used strictly to manage class reservations, tailor safe posture modifications, and share schedule updates you opt into. We never sell or rent member data."
+                },
+                {
+                  "id": "priv-3",
+                  "heading": "3. Security & Contact",
+                  "body": "For any privacy questions or data removal requests, please contact our studio desk at info@xyz.com or +1 00000 00000."
+                }
+              ]
+            }
+          }
+        },
+        "TermsPage": {
+          "variants": {
+            "FitnessYogaTermsPage": {
+              "banner": {
+                "eyebrow": "Studio Guidelines",
+                "title": "Terms &",
+                "titleAccent": "Conditions",
+                "subtitle": "Clear studio etiquette, class booking windows, and mindful participation guidelines.",
+                "paths": [
+                  {
+                    "id": "p-home",
+                    "label": "Home",
+                    "href": "/"
+                  },
+                  {
+                    "id": "p-terms",
+                    "label": "Terms & Conditions"
+                  }
+                ],
+                "bgImage": "/images/yoga/hero3.jpg",
+                "bgImageAlt": "Nirvana Yoga Studio"
+              },
+              "lastUpdated": "Last Updated: December 2026",
+              "sections": [
+                {
+                  "id": "term-1",
+                  "heading": "1. Mindful Participation & Safety",
+                  "body": "Yoga and fitness classes are practiced at your own pace. Please inform your instructor of any injuries, surgeries, or pregnancy prior to class so safe modifications can be provided."
+                },
+                {
+                  "id": "term-2",
+                  "heading": "2. Class Reservations & Cancellations",
+                  "body": "To keep small-batch classes fair for everyone, please release reserved mats at least 4 hours before class start time."
+                },
+                {
+                  "id": "term-3",
+                  "heading": "3. Studio Address Etiquette",
+                  "body": "Please keep mobile devices silenced inside practice halls and arrive 10 minutes early to settle in peacefully."
+                }
+              ]
+            }
+          }
+        },
+        "SitemapPage": {
+          "variants": {
+            "FitnessYogaSitemapPage": {
+              "banner": {
+                "eyebrow": "Site Directory",
+                "title": "Nirvana Yoga",
+                "titleAccent": "Sitemap",
+                "subtitle": "Quickly navigate every page, class track, instructor profile, and wellness resource.",
+                "paths": [
+                  {
+                    "id": "p-home",
+                    "label": "Home",
+                    "href": "/"
+                  },
+                  {
+                    "id": "p-site",
+                    "label": "Sitemap"
+                  }
+                ],
+                "bgImage": "/images/yoga/hero3.jpg",
+                "bgImageAlt": "Nirvana Yoga Studio"
+              },
+              "groups": [
+                {
+                  "id": "sg-1",
+                  "title": "Studio & Philosophy",
+                  "description": "Explore our story, facilities, masters, and international accreditations.",
+                  "links": [
+                    {
+                      "id": "sl-home",
+                      "label": "Home",
+                      "href": "/"
+                    },
+                    {
+                      "id": "sl-about",
+                      "label": "About Nirvana Yoga",
+                      "href": "/about"
+                    },
+                    {
+                      "id": "sl-cert",
+                      "label": "Accreditations",
+                      "href": "/certifications"
+                    },
+                    {
+                      "id": "sl-inst",
+                      "label": "Yoga Masters",
+                      "href": "/instructors"
+                    },
+                    {
+                      "id": "sl-mind",
+                      "label": "Breathwork Science",
+                      "href": "/mindfulness"
+                    },
+                    {
+                      "id": "sl-ret",
+                      "label": "Wellness Retreats",
+                      "href": "/retreats"
+                    }
+                  ]
+                },
+                {
+                  "id": "sg-2",
+                  "title": "Classes & Practice",
+                  "description": "Browse daily classes, timetables, workshops, and downloadable guides.",
+                  "links": [
+                    {
+                      "id": "sl-classes",
+                      "label": "Yoga & Fitness Classes",
+                      "href": "/classes"
+                    },
+                    {
+                      "id": "sl-sched",
+                      "label": "Class Schedule",
+                      "href": "/schedule"
+                    },
+                    {
+                      "id": "sl-work",
+                      "label": "Workshops & Events",
+                      "href": "/workshops"
+                    },
+                    {
+                      "id": "sl-assess",
+                      "label": "Posture Assessments",
+                      "href": "/assessments"
+                    },
+                    {
+                      "id": "sl-res",
+                      "label": "Wellness Library",
+                      "href": "/resources"
+                    },
+                    {
+                      "id": "sl-dl",
+                      "label": "Practice Guides",
+                      "href": "/downloads"
+                    },
+                    {
+                      "id": "sl-events",
+                      "label": "Events",
+                      "href": "/events"
+                    }
+                  ]
+                },
+                {
+                  "id": "sg-3",
+                  "title": "Membership & Care",
+                  "description": "Plans, grants, member transformations, and studio support.",
+                  "links": [
+                    {
+                      "id": "sl-mem",
+                      "label": "Membership Plans",
+                      "href": "/membership"
+                    },
+                    {
+                      "id": "sl-trans",
+                      "label": "Member Transformations",
+                      "href": "/transformations"
+                    },
+                    {
+                      "id": "sl-comm",
+                      "label": "Nirvana Community",
+                      "href": "/community"
+                    },
+                    {
+                      "id": "sl-blog",
+                      "label": "Our Blog",
+                      "href": "/blog"
+                    },
+                    {
+                      "id": "sl-faq",
+                      "label": "Practice FAQs",
+                      "href": "/faq"
+                    },
+                    {
+                      "id": "sl-contact",
+                      "label": "Contact Studio",
+                      "href": "/contact"
+                    },
+                    {
+                      "id": "sl-priv",
+                      "label": "Privacy Policy",
+                      "href": "/privacy-policy"
+                    },
+                    {
+                      "id": "sl-terms",
+                      "label": "Terms & Conditions",
+                      "href": "/terms"
+                    }
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        "NotFoundPage": {
+          "variants": {
+            "FitnessYogaNotFoundPage": {
+              "codeLabel": "404",
+              "eyebrow": "Off the Path",
+              "title": "Pause, Breathe & Return",
+              "description": "The page you are looking for may have moved or been renamed. Let's guide you back to the home page.",
+              "homeCtaLabel": "Return Home",
+              "homeCtaHref": "/",
+              "secondaryCtaLabel": "Explore Classes",
+              "secondaryCtaHref": "/classes",
+              "quickLinksTitle": "Popular Quick Links",
+              "quickLinks": [
+                {
+                  "id": "nf-1",
+                  "label": "Yoga & Fitness Classes",
+                  "href": "/classes"
+                },
+                {
+                  "id": "nf-2",
+                  "label": "Daily Schedule",
+                  "href": "/schedule"
+                },
+                {
+                  "id": "nf-3",
+                  "label": "Membership Plans",
+                  "href": "/membership"
+                },
+                {
+                  "id": "nf-4",
+                  "label": "Contact Studio",
+                  "href": "/contact"
+                }
+              ]
+            }
+          }
+        },
+        "ThankYouPage": {
+          "variants": {
+            "FitnessYogaThankYouPage": {
+              "banner": {
+                "eyebrow": "Namaste",
+                "title": "Thank You for",
+                "titleAccent": "Connecting",
+                "subtitle": "We have received your message and our studio concierge will reach out shortly.",
+                "paths": [
+                  {
+                    "id": "p-home",
+                    "label": "Home",
+                    "href": "/"
+                  },
+                  {
+                    "id": "p-ty",
+                    "label": "Thank You"
+                  }
+                ],
+                "bgImage": "/images/yoga/hero3.jpg",
+                "bgImageAlt": "Nirvana Yoga Studio"
+              },
+              "badge": "Request Confirmed",
+              "title": "Your Mat Awaits at Nirvana Yoga",
+              "description": "Thank you for reaching out. Whether you're booking your first trial class or inquiring about Teacher Training, our team will reply within 24 hours.",
+              "nextStepsTitle": "What Happens Next",
+              "nextSteps": [
+                "Our studio concierge reviews your preferred class & timing",
+                "You'll receive a confirmation email with arrival & parking tips",
+                "Arrive 10 minutes early for herbal tea and a warm welcome"
+              ],
+              "homeCtaLabel": "Return to Home",
+              "homeCtaHref": "/",
+              "programsCtaLabel": "Browse Classes",
+              "programsCtaHref": "/classes"
+            }
+          }
+        },
+        "Testimonials": {
+          "variants": {
+            "FitnessYogaTestimonials": {
+              "eyebrow": "Testimonials",
+              "titleWhite": "What Our",
+              "titleAccent": "Members Say",
+              "subtitle": "Hear how daily movement, breathwork, and mindful recovery at Nirvana Yoga transform lives.",
+              "items": [
+                {
+                  "id": "test-1",
+                  "name": "Elena Mitchell",
+                  "role": "Architect",
+                  "program": "Classic Hatha & Yin",
+                  "quote": "After years of lower-back stiffness from desk work, three months of Hatha alignment and evening Yin completely changed how I move and sleep.",
+                  "rating": 5
+                },
+                {
+                  "id": "test-2",
+                  "name": "Rohan Kapoor",
+                  "role": "Marathon Runner",
+                  "program": "Power Yoga & Core Sculpt",
+                  "quote": "Marcus and Ananya blend authentic breathwork with real functional strength. My hip mobility and post-run recovery have never been stronger.",
+                  "rating": 5
+                },
+                {
+                  "id": "test-3",
+                  "name": "Sophia Laurent",
+                  "role": "Creative Director",
+                  "program": "Pranayama & Meditation",
+                  "quote": "Stepping into the sunlit bamboo shala feels like leaving the noise of the city behind. Even a 45-minute breathwork session resets my entire week.",
+                  "rating": 5
+                },
+                {
+                  "id": "test-4",
+                  "name": "Daniel Brooks",
+                  "role": "200-Hr RYS Graduate",
+                  "program": "Vinyasa Teacher Training",
+                  "quote": "The depth of anatomy, philosophy, and hands-on mentorship at Nirvana Yoga gave me the confidence to start teaching right after graduation.",
+                  "rating": 5
+                }
+              ]
+            }
+          }
+        },
+        "GalleryPage": {
+          "variants": {
+            "FitnessYogaGalleryPage": {
+              "eyebrow": "Gallery",
+              "title": "Studio",
+              "titleAccent": "Gallery",
+              "subtitle": "Moments from our sunlit practice halls, outdoor cedar decks, and community gatherings.",
+              "bgImage": "/images/yoga/hero3.jpg",
+              "bgImageAlt": "Nirvana Yoga Studio",
+              "paths": [
+                {
+                  "id": "p-home",
+                  "label": "Home",
+                  "href": "/"
+                },
+                {
+                  "id": "p-gallery",
+                  "label": "Gallery"
+                }
+              ]
+            }
+          }
+        },
+        "MissionVision": {
+          "variants": {
+            "FitnessYogaMissionVision": {
+              "items": [
+                {
+                  "id": "mission",
+                  "title": "Our Mission",
+                  "description": "To make authentic yoga, functional fitness, and nervous-system recovery accessible, joyful, and sustainable for modern lives.",
+                  "points": [
+                    "Inclusive classes tailored for beginners through advanced yogis",
+                    "Evidence-informed anatomy paired with classical yogic wisdom",
+                    "Warm, non-judgmental community culture"
+                  ]
+                },
+                {
+                  "id": "vision",
+                  "title": "Our Vision",
+                  "description": "To cultivate healthier, calmer communities where daily movement and mindful breathing become second nature.",
+                  "points": [
+                    "Eco-sustainable studio spaces powered by natural light",
+                    "Mentoring the next generation of RYS-certified teachers",
+                    "Lifelong wellness support across every life stage"
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        "CoreValues": {
+          "variants": {
+            "FitnessYogaCoreValues": {
+              "title": "Our Core Studio Values",
+              "subtitle": "Four pillars that guide every class, workshop, and interaction at Nirvana Yoga.",
+              "values": [
+                {
+                  "id": "val-1",
+                  "title": "Ahimsa (Compassionate Movement)",
+                  "description": "We honor every body's unique anatomy, prioritizing longevity over forced shapes."
+                },
+                {
+                  "id": "val-2",
+                  "title": "Prana (Breath First)",
+                  "description": "Breath leads every transition, anchoring focus and fueling sustainable stamina."
+                },
+                {
+                  "id": "val-3",
+                  "title": "Sattva (Pure Environment)",
+                  "description": "Natural wood, living plants, and calm acoustics nurture clarity from the moment you arrive."
+                },
+                {
+                  "id": "val-4",
+                  "title": "Community",
+                  "description": "Growth thrives together—through shared tea, seasonal retreats, and mutual encouragement."
+                }
+              ]
+            }
+          }
+        },
+        "EventsPage": {
+          "variants": {
+            "FitnessYogaEventsPage": {
+              "banner": {
+                "eyebrow": "Events",
+                "title": "Upcoming",
+                "titleAccent": "Events",
+                "subtitle": "Join special yoga gatherings, sound baths, breathwork immersions, and community sessions.",
+                "paths": [
+                  {
+                    "id": "p-home",
+                    "label": "Home",
+                    "href": "/"
+                  },
+                  {
+                    "id": "p-events",
+                    "label": "Events"
+                  }
+                ],
+                "bgImage": "/images/yoga/hero3.jpg",
+                "bgImageAlt": "Nirvana Yoga Studio"
+              },
+              "introTitle": "Studio Events & Gatherings",
+              "introSubtitle": "Reserve your mat early—all special sessions have limited spots for personal attention.",
+              "detailCtaLabel": "View Event",
+              "bookCtaLabel": "Reserve Your Spot",
+              "backLabel": "Back to Events",
+              "dateLabel": "Date",
+              "timeLabel": "Time",
+              "locationLabel": "Location",
+              "instructorLabel": "Host Instructor",
+              "spotsLabel": "Availability",
+              "highlightsTitle": "What to Expect",
+              "notFoundTitle": "Event Not Found",
+              "notFoundSubtitle": "The event you are looking for could not be found.",
+              "items": [
+                {
+                  "id": "full-moon-sound-bath",
+                  "category": "Sound Healing",
+                  "date": "December 20, 2026",
+                  "time": "6:30 PM – 8:00 PM",
+                  "location": "Quiet Studio Hall",
+                  "instructor": "Elena Rostova & Dev Patel",
+                  "spots": "18 Mats Max",
+                  "title": "Full Moon Sound Bath & Yin Immersion",
+                  "excerpt": "Unwind under soft candlelight with bolster-supported Yin postures and live crystal singing bowls.",
+                  "overview": "Designed to calm a busy nervous system, this 90-minute evening event blends gentle floor-based Yin poses with resonant crystal and Tibetan singing bowls, closing with guided Yoga Nidra.",
+                  "highlights": [
+                    "45 minutes of bolster-supported restorative Yin",
+                    "45 minutes of acoustic crystal singing bowl immersion",
+                    "Complimentary warm chamomile tea in the lounge"
+                  ],
+                  "image": "/images/yoga/yoga-yin.jpg",
+                  "alt": "Evening restorative Yin yoga with bolsters"
+                },
+                {
+                  "id": "arm-balance-mobility-lab",
+                  "category": "Skill Lab",
+                  "date": "December 27, 2026",
+                  "time": "10:00 AM – 12:00 PM",
+                  "location": "Main Yoga Hall",
+                  "instructor": "Marcus Vance",
+                  "spots": "15 Mats Max",
+                  "title": "Arm Balances & Core Mechanics Lab",
+                  "excerpt": "Break down Crow, Side Plank, and safe inversion prep using simple drills and wall props.",
+                  "overview": "Learn how leverage, wrist warmups, and core engagement make arm balances feel lighter and safer. Suitable for anyone curious to build confidence off their feet.",
+                  "highlights": [
+                    "Targeted wrist & shoulder preparation drills",
+                    "Step-by-step Crow and Side Plank progressions",
+                    "Partner-assisted balance techniques with blocks"
+                  ],
+                  "image": "/images/yoga/yoga-power.jpg",
+                  "alt": "Athletic core and power yoga workshop"
+                },
+                {
+                  "id": "sunrise-outdoor-vinyasa",
+                  "category": "Community Flow",
+                  "date": "January 03, 2027",
+                  "time": "7:30 AM – 9:00 AM",
+                  "location": "Outdoor Cedar Deck",
+                  "instructor": "Ananya Sharma",
+                  "spots": "20 Mats Max",
+                  "title": "New Year Sunrise Vinyasa & Tea Circle",
+                  "excerpt": "Welcome the new year with an energizing morning flow in fresh air followed by herbal tea.",
+                  "overview": "Flow through breath-led sun salutations on our cedar deck surrounded by greenery, followed by a relaxed 20-minute intention-setting and herbal tea circle.",
+                  "highlights": [
+                    "60-minute all-levels energizing Vinyasa flow",
+                    "Guided morning pranayama & intention setting",
+                    "Freshly brewed herbal tea & light fruit"
+                  ],
+                  "image": "/images/yoga/yoga-retreat.jpg",
+                  "alt": "Outdoor cedar yoga deck in morning light"
+                },
+                {
+                  "id": "breathwork-stress-reset",
+                  "category": "Mindfulness",
+                  "date": "January 10, 2027",
+                  "time": "4:00 PM – 5:30 PM",
+                  "location": "Quiet Studio Hall",
+                  "instructor": "Dev Patel",
+                  "spots": "16 Mats Max",
+                  "title": "Breathwork & Deep Stress Reset",
+                  "excerpt": "Practical pranayama tools and guided stillness to lower daily stress and improve sleep.",
+                  "overview": "Discover simple breathing patterns you can use at your desk, before sleep, or anytime stress rises. Includes seated cushion setup and a printable home tracker.",
+                  "highlights": [
+                    "Nadi Shodhana & Box Breathing practice",
+                    "Posture-supported seated meditation tips",
+                    "Includes printable 30-day breath tracker"
+                  ],
+                  "image": "/images/yoga/yoga-meditation.jpg",
+                  "alt": "Calm seated meditation and breathwork session"
+                }
+              ]
+            }
+          }
+        }
+      }
+    }
+  },
+  "pages": {
+    "home": {
+      "components": [
+        {
+          "key": "Hero",
+          "component": "Hero"
+        },
+        {
+          "key": "AboutUs",
+          "component": "AboutUs"
+        },
+        {
+          "key": "WhyChooseUs",
+          "component": "WhyChooseUs"
+        },
+        {
+          "key": "Classes",
+          "component": "Classes"
+        },
+        {
+          "key": "Certifications",
+          "component": "Certifications"
+        },
+        {
+          "key": "Instructors",
+          "component": "Instructors"
+        },
+        {
+          "key": "Gallery",
+          "component": "Gallery"
+        },
+        {
+          "key": "Testimonials",
+          "component": "Testimonials"
+        },
+        {
+          "key": "BlogPage",
+          "component": "BlogSection"
+        },
+        {
+          "key": "Faq",
+          "component": "Faq"
+        },
+        {
+          "key": "Contact",
+          "component": "Contact"
+        }
+      ]
+    },
+    "about": {
+      "components": [
+        {
+          "key": "AboutPage",
+          "component": "Breadcrumb"
+        },
+        {
+          "key": "AboutUs",
+          "component": "AboutUs"
+        },
+        {
+          "key": "MissionVision",
+          "component": "MissionVision"
+        },
+        {
+          "key": "CoreValues",
+          "component": "CoreValues"
+        }
+      ]
+    },
+    "certifications": {
+      "components": [
+        {
+          "key": "CertificationsPage",
+          "component": "CertificationsPageContent"
+        }
+      ]
+    },
+    "certificationDetail": {
+      "components": [
+        {
+          "key": "CertificationsPage",
+          "component": "CertificationDetailContent"
+        }
+      ]
+    },
+    "classes": {
+      "components": [
+        {
+          "key": "ClassesPage",
+          "component": "ClassesPageContent"
+        }
+      ]
+    },
+    "classDetail": {
+      "components": [
+        {
+          "key": "ClassesPage",
+          "component": "ClassDetailContent"
+        }
+      ]
+    },
+    "instructors": {
+      "components": [
+        {
+          "key": "Instructors",
+          "component": "Instructors"
+        }
+      ]
+    },
+    "instructorDetail": {
+      "components": [
+        {
+          "key": "InstructorsPage",
+          "component": "InstructorDetailContent"
+        }
+      ]
+    },
+    "membership": {
+      "components": [
+        {
+          "key": "MembershipPage",
+          "component": "MembershipPageContent"
+        }
+      ]
+    },
+    "contact": {
+      "components": [
+        {
+          "key": "ContactPage",
+          "component": "ContactPageContent"
+        }
+      ]
+    },
+    "transformations": {
+      "components": [
+        {
+          "key": "TransformationsPage",
+          "component": "TransformationsPageContent"
+        }
+      ]
+    },
+    "assessments": {
+      "components": [
+        {
+          "key": "AssessmentsPage",
+          "component": "AssessmentsPageContent"
+        }
+      ]
+    },
+    "schedule": {
+      "components": [
+        {
+          "key": "SchedulePage",
+          "component": "SchedulePageContent"
+        }
+      ]
+    },
+    "workshops": {
+      "components": [
+        {
+          "key": "WorkshopsPage",
+          "component": "InfoGridPageContent"
+        }
+      ]
+    },
+    "community": {
+      "components": [
+        {
+          "key": "CommunityPage",
+          "component": "CommunityPageContent"
+        }
+      ]
+    },
+    "resources": {
+      "components": [
+        {
+          "key": "ResourcesPage",
+          "component": "ResourcesPageContent"
+        }
+      ]
+    },
+    "retreats": {
+      "components": [
+        {
+          "key": "RetreatsPage",
+          "component": "RetreatsPageContent"
+        }
+      ]
+    },
+    "mindfulness": {
+      "components": [
+        {
+          "key": "MindfulnessPage",
+          "component": "InfoGridPageContent"
+        }
+      ]
+    },
+    "downloads": {
+      "components": [
+        {
+          "key": "DownloadsPage",
+          "component": "DownloadsPageContent"
+        }
+      ]
+    },
+    "faq": {
+      "components": [
+        {
+          "key": "Faq",
+          "component": "Faq"
+        }
+      ]
+    },
+    "blog": {
+      "components": [
+        {
+          "key": "BlogPage",
+          "component": "BlogPageContent"
+        }
+      ]
+    },
+    "blogDetail": {
+      "components": [
+        {
+          "key": "BlogPage",
+          "component": "BlogDetailContent"
+        }
+      ]
+    },
+    "privacyPolicy": {
+      "components": [
+        {
+          "key": "PrivacyPage",
+          "component": "LegalPageContent"
+        }
+      ]
+    },
+    "terms": {
+      "components": [
+        {
+          "key": "TermsPage",
+          "component": "LegalPageContent"
+        }
+      ]
+    },
+    "sitemap": {
+      "components": [
+        {
+          "key": "SitemapPage",
+          "component": "SitemapPageContent"
+        }
+      ]
+    },
+    "notFound": {
+      "components": [
+        {
+          "key": "NotFoundPage",
+          "component": "NotFoundContent"
+        }
+      ]
+    },
+    "thankYou": {
+      "components": [
+        {
+          "key": "ThankYouPage",
+          "component": "ThankYouContent"
+        }
+      ]
+    },
+    "gallery": {
+      "components": [
+        {
+          "key": "Gallery",
+          "component": "Gallery"
+        }
+      ]
+    },
+    "events": {
+      "components": [
+        {
+          "key": "EventsPage",
+          "component": "EventsPageContent"
+        }
+      ]
+    },
+    "eventDetail": {
+      "components": [
+        {
+          "key": "EventsPage",
+          "component": "EventDetailContent"
+        }
+      ]
+    }
+  }
+}
